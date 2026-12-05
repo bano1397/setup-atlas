@@ -136,12 +136,16 @@ def _opponent(g: dict, team: str) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser(prog="setup_atlas")
-    ap.add_argument("command", choices=["build"])
+    ap.add_argument("command", choices=["build", "demo"])
     ap.add_argument("--data", type=Path, default=None, help="path to the GRID starter repo clone")
     ap.add_argument("--out", type=Path, default=Path("../derived"))
     ap.add_argument("--team", action="append", help="limit to series involving this team name")
     ap.add_argument("--limit", type=int, default=None)
     a = ap.parse_args()
+    if a.command == "demo":
+        from .demo import generate
+        print(json.dumps(generate(a.out)))
+        return
     meta = build((a.data or data_dir()).resolve(), a.out, set(a.team) if a.team else None, a.limit)
     print(json.dumps(meta))
 

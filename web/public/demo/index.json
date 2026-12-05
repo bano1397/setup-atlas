@@ -1,0 +1,74 @@
+{
+  "build": {
+    "defenceRounds": 206,
+    "games": 36,
+    "series": 8,
+    "teams": 4
+  },
+  "demo": true,
+  "maps": [
+    "demo-harbor",
+    "demo-quarry"
+  ],
+  "minDefenceRounds": 8,
+  "minGames": 2,
+  "radiusCm": 500,
+  "teams": [
+    {
+      "id": "demo-4",
+      "maps": {
+        "demo-harbor": {
+          "defenceRounds": 32,
+          "maps": 6
+        },
+        "demo-quarry": {
+          "defenceRounds": 36,
+          "maps": 3
+        }
+      },
+      "name": "Demo Comets"
+    },
+    {
+      "id": "demo-1",
+      "maps": {
+        "demo-harbor": {
+          "defenceRounds": 20,
+          "maps": 3
+        },
+        "demo-quarry": {
+          "defenceRounds": 6,
+          "maps": 4
+        }
+      },
+      "name": "Demo Falcons"
+    },
+    {
+      "id": "demo-3",
+      "maps": {
+        "demo-harbor": {
+          "defenceRounds": 28,
+          "maps": 5
+        },
+        "demo-quarry": {
+          "defenceRounds": 32,
+          "maps": 6
+        }
+      },
+      "name": "Demo Lanterns"
+    },
+    {
+      "id": "demo-2",
+      "maps": {
+        "demo-harbor": {
+          "defenceRounds": 24,
+          "maps": 4
+        },
+        "demo-quarry": {
+          "defenceRounds": 28,
+          "maps": 5
+        }
+      },
+      "name": "Demo Tide"
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "id": "demo-1",
+  "maps": {
+    "demo-harbor": {
+      "defenceRoundDates": [
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03"
+      ],
+      "defenceRounds": 20,
+      "enoughEvidence": true,
+      "hotspots": [
+        {
+          "ability": "trapwire",
+          "abilityName": "Trapwire",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 11,
+          "evidence": [
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 4,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 4,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 3,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 4,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 6,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 2,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 3,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 6,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 2,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 7,
+              "series": "demo-series-0-0"
+            }
+          ],
+          "id": "demo-harbor-0",
+          "kind": "trap",
+          "rounds": 11,
+          "x": 1000,
+          "y": 1000
+        },
+        {
+          "ability": "cyber-cage",
+          "abilityName": "Cyber Cage",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 6,
+          "evidence": [
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 5,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 4,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 2,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-0"
+            }
+          ],
+          "id": "demo-harbor-1",
+          "kind": "deployable",
+          "rounds": 6,
+          "x": 1800,
+          "y": 2000
+        },
+        {
+          "ability": "spycam",
+          "abilityName": "Spycam",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 5,
+          "evidence": [
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 6,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 3,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 4,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 3,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 4,
+              "series": "demo-series-0-0"
+            }
+          ],
+          "id": "demo-harbor-2",
+          "kind": "camera",
+          "rounds": 5,
+          "x": 3200,
+          "y": 1500
+        },
+        {
+          "ability": "alarmbot",
+          "abilityName": "Alarmbot",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 4,
+          "evidence": [
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 2,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 4,
+              "series": "demo-series-0-0"
+            }
+          ],
+          "id": "demo-harbor-3",
+          "kind": "trap",
+          "rounds": 4,
+          "x": 4600,
+          "y": 1200
+        },
+        {
+          "ability": "nanoswarm",
+          "abilityName": "Nanoswarm",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 3,
+          "evidence": [
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 7,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 6,
+              "series": "demo-series-0-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 2,
+              "series": "demo-series-0-0"
+            }
+          ],
+          "id": "demo-harbor-4",
+          "kind": "trap",
+          "rounds": 3,
+          "x": 5400,
+          "y": 2200
+        }
+      ],
+      "maps": 3
+    },
+    "demo-quarry": {
+      "defenceRoundDates": [
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-04"
+      ],
+      "defenceRounds": 6,
+      "enoughEvidence": false,
+      "hotspots": [
+        {
+          "ability": "trapwire",
+          "abilityName": "Trapwire",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 3,
+          "evidence": [
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 2,
+              "series": "demo-series-0-1"
+            }
+          ],
+          "id": "demo-quarry-0",
+          "kind": "trap",
+          "rounds": 3,
+          "x": 1000,
+          "y": 1000
+        },
+        {
+          "ability": "cyber-cage",
+          "abilityName": "Cyber Cage",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 2,
+          "evidence": [
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            }
+          ],
+          "id": "demo-quarry-1",
+          "kind": "deployable",
+          "rounds": 2,
+          "x": 1800,
+          "y": 2000
+        },
+        {
+          "ability": "spycam",
+          "abilityName": "Spycam",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 2,
+          "evidence": [
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            }
+          ],
+          "id": "demo-quarry-2",
+          "kind": "camera",
+          "rounds": 2,
+          "x": 3200,
+          "y": 1700
+        },
+        {
+          "ability": "alarmbot",
+          "abilityName": "Alarmbot",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 1,
+          "evidence": [
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            }
+          ],
+          "id": "demo-quarry-3",
+          "kind": "trap",
+          "rounds": 1,
+          "x": 4600,
+          "y": 1200
+        },
+        {
+          "ability": "nanoswarm",
+          "abilityName": "Nanoswarm",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 1,
+          "evidence": [
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Tide",
+              "players": [
+                "Demo Pilot 1-1",
+                "Demo Pilot 1-2",
+                "Demo Pilot 1-3",
+                "Demo Pilot 1-4",
+                "Demo Pilot 1-5"
+              ],
+              "round": 1,
+              "series": "demo-series-0-1"
+            }
+          ],
+          "id": "demo-quarry-4",
+          "kind": "trap",
+          "rounds": 1,
+          "x": 5400,
+          "y": 2200
+        }
+      ],
+      "maps": 4
+    }
+  },
+  "name": "Demo Falcons"
+}
