@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react'
 import { loadIndex, loadOutline, loadTeam } from './data'
 import { EvidencePanel } from './EvidencePanel'
+import { filterTeamMap, playersForMap } from './filters'
+import { mostRepeatedSetup } from './setups'
 import { MapView } from './MapView'
 import { MIN_DEFENCE_ROUNDS, MIN_MAPS, SELF_SCOUT_TEAM, headline, sampleIsUsable, titleCase, visibleHotspots } from './insight'
 import type { AtlasIndex, Outline, TeamDoc } from './types'
@@ -17,6 +19,10 @@ export default function App() {
   const [outline, setOutline] = useState<Load<Outline> | null>(null)
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState<string | null>(null)
+  const [player, setPlayer] = useState('')
+  const [from, setFrom] = useState('')
+  const [to, setTo] = useState('')
+  useEffect(() => { setPlayer('') }, [teamId, map])
   const [minRounds, setMinRounds] = useState(4)
   const [kinds, setKinds] = useState<Set<string>>(new Set(KINDS))
 
@@ -70,9 +76,12 @@ export default function App() {
     )
 
   const teamDoc = team?.state === 'ready' ? team.value : null
-  const tm = teamDoc && map ? teamDoc.maps[map] : null
+  const rawMap = teamDoc && map ? teamDoc.maps[map] : null
+  const players = rawMap ? playersForMap(rawMap) : []
+  const tm = rawMap ? filterTeamMap(rawMap, { player, from, to }) : null
+  const setup = tm ? mostRepeatedSetup(tm) : null
   const spots = tm ? visibleHotspots(tm, { minRounds, kinds }) : []
-  const spot = tm && selected ? tm.hotspots.find((h) => h.id === selected) ?? null : null
+  const spot = tm && selected ? spots.find((h) => h.id === selected) ?? null : null
   const isSelf = teamDoc?.name === SELF_SCOUT_TEAM
 
   return (
@@ -121,7 +130,24 @@ export default function App() {
               </div>
             </header>
             {tm && map && <p className={`headline ${sampleIsUsable(tm) ? '' : 'warn'}`}>{headline(teamDoc.name, map, tm)}</p>}
+            {setup && tm && <button className="setup-card" onClick={() => {
+              const first = tm.hotspots.find(h => h.id === setup.hotspotIds[0])!
+              setMinRounds(n => Math.min(n, first.rounds))
+              setKinds(current => new Set([...current, first.kind]))
+              setSelected(first.id)
+            }}>
+              Most repeated setup: {setup.hotspotIds.map(id => {
+                const rank = tm.hotspots.findIndex(h => h.id === id) + 1
+                return `${tm.hotspots[rank - 1].abilityName} #${rank}`
+              }).join(' + ')} in {setup.rounds}/{setup.defenceRounds} defence rounds
+            </button>}
             <div className="controls">
+              <label>Player <select value={player} onChange={e => setPlayer(e.target.value)}>
+                <option value="">All</option>
+                {players.map(p => <option key={p} value={p}>{p}</option>)}
+              </select></label>
+              <label>From <input type="date" value={from} onChange={e => setFrom(e.target.value)} /></label>
+              <label>To <input type="date" value={to} onChange={e => setTo(e.target.value)} /></label>
               <label>Show hotspots seen in at least
                 <input type="number" min={1} max={20} value={minRounds}
                        onChange={(e) => setMinRounds(Math.max(1, Number(e.target.value) || 1))} /> rounds</label>

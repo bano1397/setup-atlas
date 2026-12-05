@@ -111,6 +111,7 @@ def build(root: Path, out: Path, team_filter: set[str] | None, series_limit: int
                 ],
             })
         by_team[team][m] = {
+            "defenceRoundDates": sorted(game_info[g]["started_at"][:10] for _, g, _ in rounds),
             "defenceRounds": len(rounds), "maps": len(map_games[(team, m)]),
             "enoughEvidence": (len(rounds) >= MIN_DEFENCE_ROUNDS
                                and len({(sid, gid) for sid, gid, _ in rounds}) >= MIN_GAMES),

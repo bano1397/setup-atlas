@@ -22,6 +22,7 @@ export interface Hotspot {
 }
 
 export interface TeamMap {
+  defenceRoundDates: string[]
   defenceRounds: number
   maps: number
   enoughEvidence: boolean
