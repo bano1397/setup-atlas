@@ -1,0 +1,13 @@
+[project]
+name = "setup-atlas"
+version = "0.1.0"
+description = "Evidence-first VALORANT utility setup scouting from GRID data"
+requires-python = ">=3.14"
+dependencies = []
+license = "MIT"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
