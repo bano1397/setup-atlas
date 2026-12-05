@@ -14,6 +14,7 @@ from .replay import replay
 from .supplement import index
 
 MIN_DEFENCE_ROUNDS = 8
+MIN_GAMES = 2
 TOP_HOTSPOTS = 40
 
 
@@ -111,7 +112,9 @@ def build(root: Path, out: Path, team_filter: set[str] | None, series_limit: int
             })
         by_team[team][m] = {
             "defenceRounds": len(rounds), "maps": len(map_games[(team, m)]),
-            "enoughEvidence": len(rounds) >= MIN_DEFENCE_ROUNDS, "hotspots": hot,
+            "enoughEvidence": (len(rounds) >= MIN_DEFENCE_ROUNDS
+                               and len({(sid, gid) for sid, gid, _ in rounds}) >= MIN_GAMES),
+            "hotspots": hot,
         }
     for team, maps in by_team.items():
         name = team_names.get(team, team)
@@ -119,7 +122,7 @@ def build(root: Path, out: Path, team_filter: set[str] | None, series_limit: int
         teams_index.append({"id": team, "name": name,
                             "maps": {m: {"defenceRounds": v["defenceRounds"], "maps": v["maps"]} for m, v in maps.items()}})
     meta["seconds"] = round(time.time() - t0, 1)
-    index_doc = {"minDefenceRounds": MIN_DEFENCE_ROUNDS, "radiusCm": 500,
+    index_doc = {"minDefenceRounds": MIN_DEFENCE_ROUNDS, "minGames": MIN_GAMES, "radiusCm": 500,
                  "teams": sorted(teams_index, key=lambda t: t["name"].lower()),
                  "maps": sorted(outline_pts), "build": meta}
     (out / "index.json").write_text(json.dumps(index_doc))
