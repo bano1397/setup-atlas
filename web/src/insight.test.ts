@@ -7,7 +7,7 @@ const hs = (rounds: number, kind: Hotspot['kind'] = 'trap'): Hotspot => ({
   x: 0, y: 0, rounds, casts: rounds, aim: { dx: 1, dy: 0, concentration: 1 }, evidence: [],
 })
 const tm = (defenceRounds: number, maps: number, hotspots: Hotspot[] = []): TeamMap => ({
-  defenceRounds, maps, enoughEvidence: true, hotspots,
+  defenceRoundDates: [], defenceRounds, maps, enoughEvidence: true, hotspots,
 })
 
 describe('sample rule', () => {

@@ -110,3 +110,6 @@ td { border-bottom: 1px solid #1a222c; padding: 6px 4px; }
   .side { max-height: 40vh; }
   .map { height: 60vh; }
 }
+
+.setup-card { align-self: flex-start; text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; font-size: 13px; }
+.setup-card:hover { border-color: var(--accent); }

@@ -14,7 +14,8 @@ from setup_atlas.replay import SeriesReplay
 )
 def test_enough_evidence_requires_rounds_from_two_games(monkeypatch, defence_counts, enough):
     games = {
-        f"g{i}": {"series_id": "s1", "team1_id": "t1", "team2_id": "t2", "map": "haven"}
+        f"g{i}": {"series_id": "s1", "team1_id": "t1", "team2_id": "t2", "map": "haven",
+                  "started_at": f"2026-01-{2-i:02d}T12:00:00Z"}
         for i in range(len(defence_counts))
     }
     rep = SeriesReplay("s1", round_sides={
@@ -35,6 +36,10 @@ def test_enough_evidence_requires_rounds_from_two_games(monkeypatch, defence_cou
         team = json.loads((out / "teams" / "t1.json").read_text())
         assert team["maps"]["haven"]["defenceRounds"] == sum(defence_counts)
         assert team["maps"]["haven"]["enoughEvidence"] is enough
+        assert team["maps"]["haven"]["defenceRoundDates"] == sorted(
+            date for i, count in enumerate(defence_counts)
+            for date in [f"2026-01-{2-i:02d}"] * count
+        )
         index = json.loads((out / "index.json").read_text())
         assert index["minDefenceRounds"] == 8
         assert index["minGames"] == 2
