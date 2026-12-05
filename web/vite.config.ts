@@ -20,6 +20,7 @@ export default defineConfig({
   plugins: [react(), stripLicensedData()],
   test: {
     environment: 'jsdom',
+    exclude: ['e2e/**', 'node_modules/**'],
     include: ['src/**/*.test.ts', 'src/**/*.test.tsx'],
   },
 })
