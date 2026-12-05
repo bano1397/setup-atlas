@@ -42,6 +42,8 @@ export interface TeamIndexEntry {
 }
 
 export interface AtlasIndex {
+  demo?: boolean
+  minGames?: number
   minDefenceRounds: number
   radiusCm: number
   teams: TeamIndexEntry[]

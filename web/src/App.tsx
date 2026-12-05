@@ -31,7 +31,7 @@ export default function App() {
       .then((value) => {
         setIndex({ state: 'ready', value })
         const self = value.teams.find((t) => t.name === SELF_SCOUT_TEAM)
-        if (self) setTeamId(self.id)
+        setTeamId(self?.id ?? value.teams[0]?.id ?? null)
       })
       .catch((e: Error) => setIndex({ state: 'error', message: e.message }))
   }, [])
@@ -85,7 +85,7 @@ export default function App() {
   const isSelf = teamDoc?.name === SELF_SCOUT_TEAM
 
   return (
-    <div className="app">
+    <><div hidden={!index.value.demo} role="status" style={{ padding: 12, background: '#ffe69a', color: '#222', textAlign: 'center' }}>Demo data: synthetic teams and maps, not real matches.</div><div className="app">
       <nav className="side" aria-label="Team and map">
         <div className="brand"><span className="mark" aria-hidden>◆</span> Setup Atlas</div>
         <label className="search">
@@ -175,6 +175,6 @@ export default function App() {
         )}
       </main>
       {spot && tm && <EvidencePanel spot={spot} teamMap={tm} onClose={() => setSelected(null)} />}
-    </div>
+    </div></>
   )
 }

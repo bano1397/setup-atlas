@@ -1,0 +1,1334 @@
+{
+  "id": "demo-2",
+  "maps": {
+    "demo-harbor": {
+      "defenceRoundDates": [
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-04"
+      ],
+      "defenceRounds": 24,
+      "enoughEvidence": true,
+      "hotspots": [
+        {
+          "ability": "trapwire",
+          "abilityName": "Trapwire",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 14,
+          "evidence": [
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 6,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 6,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 6,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            }
+          ],
+          "id": "demo-harbor-0",
+          "kind": "trap",
+          "rounds": 14,
+          "x": 1000,
+          "y": 1000
+        },
+        {
+          "ability": "cyber-cage",
+          "abilityName": "Cyber Cage",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 7,
+          "evidence": [
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 6,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-0"
+            }
+          ],
+          "id": "demo-harbor-1",
+          "kind": "deployable",
+          "rounds": 7,
+          "x": 1800,
+          "y": 2000
+        },
+        {
+          "ability": "spycam",
+          "abilityName": "Spycam",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 6,
+          "evidence": [
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-0"
+            }
+          ],
+          "id": "demo-harbor-2",
+          "kind": "camera",
+          "rounds": 6,
+          "x": 3200,
+          "y": 1500
+        },
+        {
+          "ability": "alarmbot",
+          "abilityName": "Alarmbot",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 5,
+          "evidence": [
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-0"
+            }
+          ],
+          "id": "demo-harbor-3",
+          "kind": "trap",
+          "rounds": 5,
+          "x": 4600,
+          "y": 1200
+        },
+        {
+          "ability": "nanoswarm",
+          "abilityName": "Nanoswarm",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 4,
+          "evidence": [
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-0"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-0"
+            }
+          ],
+          "id": "demo-harbor-4",
+          "kind": "trap",
+          "rounds": 4,
+          "x": 5400,
+          "y": 2200
+        }
+      ],
+      "maps": 4
+    },
+    "demo-quarry": {
+      "defenceRoundDates": [
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-01",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-03",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-04",
+        "2026-01-05",
+        "2026-01-05",
+        "2026-01-05",
+        "2026-01-05",
+        "2026-01-05"
+      ],
+      "defenceRounds": 28,
+      "enoughEvidence": true,
+      "hotspots": [
+        {
+          "ability": "trapwire",
+          "abilityName": "Trapwire",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 16,
+          "evidence": [
+            {
+              "date": "2026-01-05",
+              "game": 5,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-05",
+              "game": 5,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-05",
+              "game": 5,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            }
+          ],
+          "id": "demo-quarry-0",
+          "kind": "trap",
+          "rounds": 16,
+          "x": 1000,
+          "y": 1000
+        },
+        {
+          "ability": "cyber-cage",
+          "abilityName": "Cyber Cage",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 8,
+          "evidence": [
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-05",
+              "game": 5,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 6,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-05",
+              "game": 5,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-1"
+            }
+          ],
+          "id": "demo-quarry-1",
+          "kind": "deployable",
+          "rounds": 8,
+          "x": 1800,
+          "y": 2000
+        },
+        {
+          "ability": "spycam",
+          "abilityName": "Spycam",
+          "agent": "Cypher",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 7,
+          "evidence": [
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 6,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            }
+          ],
+          "id": "demo-quarry-2",
+          "kind": "camera",
+          "rounds": 7,
+          "x": 3200,
+          "y": 1700
+        },
+        {
+          "ability": "alarmbot",
+          "abilityName": "Alarmbot",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 6,
+          "evidence": [
+            {
+              "date": "2026-01-05",
+              "game": 5,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-03",
+              "game": 3,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 4,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-02",
+              "game": 2,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            }
+          ],
+          "id": "demo-quarry-3",
+          "kind": "trap",
+          "rounds": 6,
+          "x": 4600,
+          "y": 1200
+        },
+        {
+          "ability": "nanoswarm",
+          "abilityName": "Nanoswarm",
+          "agent": "Killjoy",
+          "aim": {
+            "concentration": 1,
+            "dx": 1,
+            "dy": 0
+          },
+          "casts": 4,
+          "evidence": [
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 1,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 2,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-01",
+              "game": 1,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 5,
+              "series": "demo-series-1-1"
+            },
+            {
+              "date": "2026-01-04",
+              "game": 4,
+              "opponent": "Demo Lanterns",
+              "players": [
+                "Demo Pilot 2-1",
+                "Demo Pilot 2-2",
+                "Demo Pilot 2-3",
+                "Demo Pilot 2-4",
+                "Demo Pilot 2-5"
+              ],
+              "round": 3,
+              "series": "demo-series-1-1"
+            }
+          ],
+          "id": "demo-quarry-4",
+          "kind": "trap",
+          "rounds": 4,
+          "x": 5400,
+          "y": 2200
+        }
+      ],
+      "maps": 5
+    }
+  },
+  "name": "Demo Tide"
+}
