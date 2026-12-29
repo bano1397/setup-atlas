@@ -35,10 +35,13 @@ Results last run on 28 Dec 2026: all passing.
 - A slow answer for an old team never replaces the current one.
 - Keyboard: Tab, Enter, Escape with focus return, arrow keys on map tabs. Teams stay reachable at 200% zoom size.
 
+## Checked on the live demo site
+
+- 29 Dec 2026: the 25 Playwright tests pass in Chrome against the published address, and no `data/` folder is served.
+
 ## Checked on the real GRID data (local only)
 
 - Full build of 817 series (28 Dec 2026): every n equals its evidence rows and never exceeds N.
-- Live demo site (29 Dec 2026): the 25 Playwright tests pass in Chrome against the published address, and no `data/` folder is served.
 - 274 team-map pages opened in the browser: no errors, headline and top hotspot agree, no hotspot outside the map.
 
 ## Not tested
