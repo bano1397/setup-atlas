@@ -37,7 +37,7 @@ Results last run on 29 Dec 2026: all passing.
 
 ## Checked on the live demo site
 
-- 29 Dec 2026, before the habit-change link was added: the 25 Playwright tests at that time pass in Chrome against the published address, and no `data/` folder is served.
+- 29 Dec 2026, with the habit-change link: all 27 Playwright tests pass in Chrome against the published address, and no `data/` folder is served.
 
 ## Checked on the real GRID data (local only)
 

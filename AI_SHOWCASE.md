@@ -1,121 +1,97 @@
-# AI workflow showcase
+# All tests passed, and the feature was still not good enough
 
-Team and player results computed from the licensed GRID data are described here without their figures. The figures can be shown to judges.
+**How I built Setup Atlas with JetBrains Air, WebStorm and Claude Code. By Shehar Bano.**
 
-How Setup Atlas was built with AI agents, written from a dated log kept during the build. Everything here happened, including the mistakes. The prompts given to JetBrains Air are in [docs/AIR_PROMPTS.md](docs/AIR_PROMPTS.md).
+JetBrains Air built parts of this app in eight sessions. Some of its work was right the first time. Some passed every test and was still not good enough. This is the story of both, taken from a log kept during the build.
 
-## Tools
+Results from the licensed GRID data are described here without their figures. All the prompts from sessions 2 to 8 are in [docs/AIR_PROMPTS.md](docs/AIR_PROMPTS.md).
 
-| Tool | Role |
+## The task
+
+Setup Atlas shows where a VALORANT team places its defensive utility, how often, and in which rounds. A coach may plan a match with these numbers, so every number must be right, and the app must say when it does not know.
+
+That gave me one question for the whole build: **how do I use AI agents and still trust the result?**
+
+## Who did what
+
+| | Role |
 |---|---|
-| **JetBrains Air** (standalone Air app, signed in with the hackathon JetBrains account), agent Codex / GPT 6.1 Sol Low, "Full" mode | Implemented the features below from written specs |
-| **WebStorm 2026.3** (All Products Pack, hackathon licence) | Project, Git, `.idea` settings |
-| **Claude Code** (Anthropic) | Research, the first pipeline, writing the Air prompts, reviewing every Air change, running tests and browser checks |
+| **JetBrains Air** (Codex / GPT 6.1 Sol Low, Full mode) | Built features from written specifications, with tests |
+| **WebStorm 2026.3** | The project workspace: project settings and Git |
+| **Claude Code** | Research, the first pipeline, writing the Air prompts, reviewing every Air change, the audit and its fixes |
+| **Shehar Bano** | Ran the Air sessions, made the decisions, approved the changes |
 
-The workflow: write a precise spec, let Air implement it, then review the diff, re-run every test suite, and check the result in a real browser on real data. When the result was wrong or weak, write a follow-up with the evidence and send it back to Air.
+Every Air session followed the same loop:
 
-## One rule for every prompt: licensed data stays local
+1. **Specify.** Say what to build, which files to touch, and the exact test commands.
+2. **Build.** Air writes the code and the tests, and runs them.
+3. **Check.** Read the changes, run the tests again, and use the feature in a browser.
+4. **Follow up.** If something is weak, send Air the evidence, not an opinion.
 
-We kept raw GRID data away from the coding agents. JetBrains Air was instructed:
+Every Air prompt also had one fixed rule: never open the licensed GRID files.
 
-> Never open, read or print anything under grid-data/ or setup-atlas/derived/ (licensed data); use only synthetic data in tests.
+## One feature, from first try to fixed
 
-Its diffs touched only source, test and demo files. Claude Code ran the local scripts and checked the local app, so it saw derived results, but was not given raw event files to read.
+**The request.** Show a team's "most repeated setup": the utility it uses together most often. ([Session 3 prompt](docs/AIR_PROMPTS.md#session-3-most-repeated-setup))
 
-## The sessions
+**What Air built.** A new function, a card under the headline, and tests. All tests passed.
 
-### Before Air: the pipeline (Claude Code)
+**What was wrong.** On real data the card was weak. The prompt was not clear enough, and Air counted only rounds with exactly the same full setup. If one more trap is added, the round no longer matches, so exact copies are rare. The tests used small invented examples, so they did not show it.
 
-- Replays GRID feeds into games, rounds and team sides; joins ability positions from the supplement; clusters placements per team, map and ability.
-- **Bug caught early:** ability events carry a game id that does not match the round's game, so every round key was empty and every denominator was 0. Fixed by tracking the current game from `series-started-game`.
-- **Bug caught by an assertion:** the first full build failed "numerator rounds must be a subset of the denominator". One cast was tagged as defence in a round where its team was recorded as attacking. The round's recorded side is now the source of truth.
+**How it was found.** By using the card on the real data. Then a local script compared two methods on every team and map: exact setups, and pairs. Pairs found a repeated setup far more often.
 
-### Air 1: the two-game evidence rule
+**The fix.** The next prompt gave Air the problem and the reason, and asked for pairs. ([Session 4 prompt](docs/AIR_PROMPTS.md#session-4-count-pairs-instead-of-full-sets)) Air changed the function and its tests.
 
-- **Spec:** a team-map needs 8+ defence rounds **and** rounds from 2+ different games.
-- **Air:** added `MIN_GAMES`, the combined rule, `minGames` in the index and a pytest.
-- **Review:** correct; it counts distinct (series, game) pairs. 22 tests passed.
+**The result.** On the same team and map, the card showed a setup with a clearly higher round count. This pair counting is still in the app: [web/src/setups.ts](web/src/setups.ts).
 
-### Air 2: player and date filters
+## What Air built
 
-- **Air:** round dates in the build, a pure `filters.ts` with tests, and Player / From / To controls.
-- **Review:** the logic was right (the player filter changes n, never N). **Gap found:** with a date range set, the "2+ games" check still counted games outside the range.
-- **Player list:** often only one name. Not a bug: these abilities belong to sentinel agents, usually one player per team.
-
-### Air 3: most repeated setup, and the date-filter gap
-
-- **Air:** `setups.ts` plus a card under the headline, and the date-filter fix.
-- **Review on real data:** the card worked but was weak. Air matched each round's *exact full set* of hotspots, which rarely repeats. A local count over every team-map with enough evidence showed that pair matching would find a repeated setup far more often than exact sets. On the team-map we inspected, the card showed a setup seen in only a handful of rounds, and its label repeated one ability name for two different spots.
-
-### Air 4: pairs and rank labels (follow-up written from that evidence)
-
-- **Air:** switched to pair counting and labelled each item "ability #rank", where the number is its rank by round count.
-- **Result:** on the same team-map, the setup's round count rose clearly, and the two spots had different rank labels.
-
-### Air 5: synthetic demo dataset
-
-- **Why:** the licence forbids republishing the GRID data, and I chose to keep real results out of the public repo as well, so it needs invented data to run.
-- **Air:** a seeded generator with fictional teams, players and maps in the real JSON format, a CLI command, tests, a `/data` → `/demo` fallback and a "Demo data" banner.
-- **Review:** no real team, player or map names in the output; the production build keeps the demo and still strips licensed data.
-- **Bug found in the browser (fixed by Claude Code):** the Vite dev server answers a missing `/data/index.json` with `index.html` and HTTP 200, so the 404-only fallback never fired. The fix also falls back when the response is not JSON, with a new test.
-
-### Air 6: making the demo believable (follow-up)
-
-- **Problems seen in the browser:** all hotspots in one clump at the edge of the map, a fake-looking 12/12 (100%), an empty screen on load, and a footer with no number.
-- **Air:** fixed all four. It asked permission before editing a test outside the stated scope, and it was approved.
-- **Review:** that test edit did not land. The test still assumed 2 games, so the subset check failed. The generator was correct; Claude Code rewrote the test line to compute the expected rounds from the game count.
-
-### Air 7: Playwright end-to-end tests
-
-- **Spec:** Chromium against the production build, which never contains licensed data, so the tests always run on the demo.
-- **Air:** 7 tests:
-  - banner and first team on load
-  - evidence rows equal n
-  - setup card selects a hotspot
-  - filters never raise n or change N
-  - date range with no games shows an empty state
-  - under-minimum warning
-  - keyboard Tab and Enter
-- Every test also fails on any console error.
-- **Review:** re-run, 7 passed in 2.5 s. The assertions check behaviour, not just page loads.
-
-### After Air: the audit round (Claude Code, 28 December)
-
-Ten review agents each checked one area of a clean copy: a fresh-clone run, the pipeline, the web logic, design, accessibility, licence, docs, requirements, a skeptical judge, and test quality. They only reported; the fixes were made and re-tested afterwards.
-
-- **Planted bugs:** one agent broke the code 15 times on purpose. The tests caught only 5. The missing cases now have tests.
-- **Voided rounds:** GRID can void a round or an ability use after the fact. The pipeline ignored that and could count a round that never stood. It now drops exactly the voided events.
-- **The "2+ games" rule** could count games the wrong way under a date filter. Every game now carries its own round count.
-- **A slow network answer** for one team could replace the team the user had since opened.
-- **A new end-to-end test** found that one hotspot's aim cone was blocking clicks on its neighbour.
-- **Added:** the match brief, grid references, and a demo dataset that runs through the real clustering code.
-
-A second round of five reviewers checked the fixes. It found advice that was wrong for some abilities (Vyse's wall rises behind the player and cannot be broken), a missing agent (Veto), demo rounds that could not happen in VALORANT, and a brief that led with an old habit after a team had changed. All four were fixed, and the last one became the "Habit change" note. One reviewer planted 41 bugs and the tests missed 19, so tests were added for each. In a final run with new bugs added, every planted bug that could change a result was caught (46 of 46).
-
-### Air 8: a way straight to the main idea (29 December)
-
-- **Problem seen on the live demo:** it opens on Demo Comets, which has no habit change, so a visitor could miss the most useful feature.
-- **Air:** a demo-only link in the top bar, "See a team that changed its habit", with 2 Playwright tests that also cover keyboard, print and phone width.
-- **Review:** the change matched the spec. Every suite was re-run (37 pytest, 45 Vitest, 27 Playwright), and a check on the local real-data build confirmed that the link never appears there.
-
-## What worked
-
-- **Specs with acceptance commands.** Every prompt ended with the exact test commands. Air ran them and reported results, which were then re-run independently.
-- **Reviewing on real data, not just tests.** Two of the biggest issues (exact-set matching, the dev-server fallback) passed every unit test. They showed up only when the feature was used on the full dataset or in a browser.
-- **Evidence in follow-ups.** A count comparing the two matching methods across the whole local dataset made the fix obvious.
-
-## What the agent got wrong
-
-| Issue | How it was caught | Fixed by |
+| Session | What Air built | What the check found |
 |---|---|---|
-| Date filter still counted games outside the range | Code review | Air (session 3) |
-| Exact-set matching gave weak, rare results | Count on real data | Air (session 4) |
-| Duplicate labels (the same ability name twice) | Browser | Air (session 4) |
-| Demo fallback broken in the dev server | Browser | Claude Code, with a new test |
-| Demo hotspots off the map, 100% numbers | Browser | Air (session 6) |
-| Approved test edit did not land | Re-running pytest | Claude Code |
+| 1 | The two-game rule: no claim from a single game | Correct |
+| 2 | Player and date filters | The logic was right, but the two-game rule still counted games outside the chosen dates |
+| 3 | The "most repeated setup" card, and the fix for the date gap | The fix worked; the card was weak on real data |
+| 4 | Pair counting for that card | Clearly better on the same data |
+| 5 | The first demo dataset, with invented teams, players and maps | No real names in it; the demo did not load in the development server |
+| 6 | A more believable demo | Four problems fixed; one approved test edit was missing |
+| 7 | The first 7 Playwright browser tests | All passed; they check behaviour, not only that the page loads |
+| 8 | The demo link "See a team that changed its habit", with 2 more browser tests | Correct; a check confirmed that it never appears with real data |
 
-## Numbers
+Sessions 1 to 7 were on 5 December 2026, and session 8 was on 29 December.
 
-- Full build: 817 series in about 6 minutes on a MacBook Air (4 processes).
-- Tests: 37 pytest, 45 Vitest, 27 Playwright, all passing at the time of writing.
+## What went wrong, and how it was fixed
+
+| Problem | How it was found | Who fixed it |
+|---|---|---|
+| The two-game rule counted games outside the date range | Reading the code | Air, session 3 |
+| Exact setups rarely matched | Real data | Air, session 4 |
+| The demo did not load: the development server answered "OK" for a missing file | Browser | Claude Code, with a new test |
+| Demo circles sat outside the map, and one showed 100% | Browser | Air, session 6 |
+| A test edit was approved but never arrived | Running the tests again | Claude Code |
+
+Claude Code made mistakes too. In its first pipeline, an early version counted every number out of zero rounds, because the game id on ability events did not match the round. In the first full build, one ability use was marked as defence in a round where the team was attacking. A built-in check stopped that build, and the round's own side is now used.
+
+## Testing the tests
+
+After the first seven sessions, ten review agents in Claude Code each checked one area. One of them broke the code on purpose, 15 times. **The tests noticed only 5.**
+
+So tests were added for the gaps. A second round planted 41 bugs and the tests missed 19, so more tests were added. In the last run, the tests caught every planted bug that could change a result: **46 of 46**.
+
+These reviews found real problems, now fixed. For example, rounds that GRID had cancelled were still counted, and the match brief led with an old habit after a team had changed. That second problem led to the **Habit change** line, which is now the main idea of the app.
+
+![The Habit change line in the demo, with invented data](docs/images/demo-shift.png)
+
+## Proof you can check
+
+- **Prompts:** [docs/AIR_PROMPTS.md](docs/AIR_PROMPTS.md) has sessions 2 to 8. Session 1's prompt was not kept. Two details from licensed data are removed and marked.
+- **Commits:** [two-game rule](https://github.com/bano1397/setup-atlas/commit/e842d69), [filters and setup card](https://github.com/bano1397/setup-atlas/commit/a979d6e), [demo dataset](https://github.com/bano1397/setup-atlas/commit/23b0561), [browser tests](https://github.com/bano1397/setup-atlas/commit/5b3cc19), [habit-change link](https://github.com/bano1397/setup-atlas/commit/acb5a81). They hold Air's work together with the fixes made in review.
+- **Tests:** 37 pytest, 45 Vitest and 27 Playwright tests, all passing on 29 December 2026. The commands are in the [README](README.md#tests).
+- **Live demo:** open [Setup Atlas](https://bano1397.github.io/setup-atlas/) and click **See a team that changed its habit**, the link Air built in session 8.
+- **WebStorm:** the project settings are in [.idea](.idea).
+
+## What I learned
+
+1. **Give the agent evidence.** The follow-up prompt explained the problem and the reason, and the next version was clearly better.
+2. **Passing tests are not proof.** The weak setup card and the broken demo both passed every unit test. Real data and a real browser showed the problems.
+3. **Break your own code on purpose.** It showed exactly what the tests missed.
+4. **Write the mistakes down.** Both agents made some. The log made it possible to fix them, and to tell this story honestly.
