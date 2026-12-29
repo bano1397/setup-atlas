@@ -2,7 +2,7 @@
 
 ## Licensed GRID data
 
-The hackathon data is licensed for use during the hackathon only; it may not be redistributed, and neither may anything derived from it.
+The hackathon data is licensed for use during the hackathon only, and it may not be redistributed. Section 4(b) of the licence allows showing results made from it to the judges and in hackathon demos, with only small excerpts. This project is stricter: the public site and repository contain no real results.
 
 - **Never committed.** `.gitignore` blocks `*.zst`, `*.jsonl`, `derived/` and `web/public/data` (a symlink to `derived/`).
 - **Never shipped.** The Vite build plugin `stripLicensedData` deletes `dist/data` after every production build, and production builds only request the demo files.

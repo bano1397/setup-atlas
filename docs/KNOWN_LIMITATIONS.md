@@ -13,5 +13,5 @@
 - **Defence only.** Attack-side tendencies are not analysed.
 - **Map outlines are approximate.** They are drawn from where players used abilities, so rarely used areas may be missing. No official map art is used.
 - **Coverage is limited to the hackathon dataset.** Results reflect only the series in that release.
-- **No public real-data version.** The GRID licence does not allow redistributing the data or derivatives of it, so the real-data view runs locally. Anything public uses the synthetic demo.
+- **No public real-data version.** The GRID licence does not allow redistributing the data. It does allow showing results in hackathon demos, but this project keeps its public site and repository synthetic, so the real-data view runs locally.
 - **No Operator profiler.** The brief offers it as a separate blueprint; this project covers utility placement.

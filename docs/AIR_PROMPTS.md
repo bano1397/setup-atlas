@@ -1,6 +1,6 @@
 # Prompts given to JetBrains Air
 
-These are the prompts for Air sessions 2 to 7 (5 December 2026). Claude Code drafted them; Shehar Bano ran them in JetBrains Air and approved the changes. They are unedited except for two details from licensed data, marked [figure removed] and [example removed]. Session 1's prompt was not kept. Some details changed later: see [AI_SHOWCASE.md](../AI_SHOWCASE.md).
+These are the prompts for Air sessions 2 to 7 (5 December 2026) and 8 (29 December 2026). Claude Code drafted them; Shehar Bano ran them in JetBrains Air and approved the changes. They are unedited except for two details from licensed data, marked [figure removed] and [example removed]. Session 1's prompt was not kept. Some details changed later: see [AI_SHOWCASE.md](../AI_SHOWCASE.md).
 
 ## Session 2: Player and date filters
 
@@ -92,4 +92,18 @@ Feature: Playwright end-to-end tests for Setup Atlas. Work only in setup-atlas/w
    - No console errors during the run.
 
 3) Run: cd setup-atlas/web && npx playwright test. All tests must pass. Do not install any paid service; use the already installed Chromium.
+```
+
+## Session 8: Habit-change link in the demo
+
+```text
+Feature: a small link in the demo banner that opens the habit-change example. Work only in setup-atlas/web. Never open, read or print anything under grid-data/ or setup-atlas/derived/ or setup-atlas/web/public/data (licensed data). Do not commit.
+
+Why: the demo opens on Demo Comets, which has no "Habit change" note, so a visitor can miss the most useful feature. Demo Tide on Quarry shows it.
+
+1) src/App.tsx: when index.value.demo is true, show a button with class "link" next to the demo banner text: "See a team that changed its habit". Put it in the same visible bar, but outside the element with role="status", so the status text stays exactly "Demo data: synthetic teams and maps, not real matches."
+2) Clicking it must select the team named "Demo Tide" and the map "quarry", switch to the map view, clear all filters (also when Demo Tide is already selected), clear any selected hotspot, and clear the team search. Do not hard-code a team id. If no team has that name, do not show the button.
+3) The button must never appear with real data. Keep it readable on the orange bar, usable by keyboard, hidden in print, and without sideways scrolling at 390 px width. Keep existing behaviour and style; add a few lines to src/index.css if needed.
+4) Add Playwright tests in e2e/atlas.spec.ts: (a) from first load, clicking it shows Demo Tide, the Quarry tab selected and the "Habit change" note; (b) it also works from the match brief of Demo Tide with a From date set: the map view returns and the From date is empty.
+5) Run: cd setup-atlas/web && npx vitest run && npx tsc -b && npm run e2e. All must pass.
 ```

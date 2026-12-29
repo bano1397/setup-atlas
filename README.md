@@ -4,7 +4,7 @@
 
 Built by Shehar Bano for the Cloud9 x JetBrains "Sky's The Limit" Hackathon 2026, Category 1 (VALORANT tactical scouting, utility placement and ability analysis).
 
-**[Try the live demo](https://bano1397.github.io/setup-atlas/)** (invented demo data, no sign-in, runs in the browser)
+**[Try the live demo](https://bano1397.github.io/setup-atlas/)** (invented demo data, no sign-in, runs in the browser). Start with **See a team that changed its habit** in the top bar.
 
 ![Setup Atlas running on the synthetic demo dataset](docs/images/demo-map.png)
 
@@ -74,7 +74,7 @@ From the repository root:
 ```bash
 (cd pipeline && uv run --python 3.14 pytest)   # 37 tests
 (cd web && npm test)                           # 45 unit tests
-(cd web && npm run e2e)                        # 25 end-to-end tests on the production demo build
+(cd web && npm run e2e)                        # 27 end-to-end tests on the production demo build
 ```
 
 The end-to-end tests use your installed Google Chrome. Without Chrome, run `npx playwright install chromium` in `web/` and set `PW_CHANNEL=chromium`.
@@ -107,7 +107,7 @@ More detail: [docs/TECHNICAL_ARCHITECTURE.md](docs/TECHNICAL_ARCHITECTURE.md).
 
 ## Built with JetBrains
 
-Developed with WebStorm 2026.3, JetBrains Air and Claude Code. Claude Code wrote the first pipeline, drafted the Air prompts and reviewed every change. Seven Air sessions built the two-game evidence rule, the filters, the setup card, the first demo dataset and the first Playwright suite. The full story, including what the agents got wrong, is in [AI_SHOWCASE.md](AI_SHOWCASE.md).
+Developed with WebStorm 2026.3, JetBrains Air and Claude Code. Claude Code wrote the first pipeline, drafted the Air prompts and reviewed every change. Eight Air sessions built the two-game evidence rule, the filters, the setup card, the first demo dataset, the first Playwright suite and the demo's habit-change link. The full story, including what the agents got wrong, is in [AI_SHOWCASE.md](AI_SHOWCASE.md).
 
 ## Limitations
 

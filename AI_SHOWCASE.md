@@ -54,7 +54,7 @@ Its diffs touched only source, test and demo files. Claude Code ran the local sc
 
 ### Air 5: synthetic demo dataset
 
-- **Why:** the licence forbids publishing the data or anything derived from it, so the public repo needs invented data to run.
+- **Why:** the licence forbids republishing the GRID data, and I chose to keep real results out of the public repo as well, so it needs invented data to run.
 - **Air:** a seeded generator with fictional teams, players and maps in the real JSON format, a CLI command, tests, a `/data` → `/demo` fallback and a "Demo data" banner.
 - **Review:** no real team, player or map names in the output; the production build keeps the demo and still strips licensed data.
 - **Bug found in the browser (fixed by Claude Code):** the Vite dev server answers a missing `/data/index.json` with `index.html` and HTTP 200, so the 404-only fallback never fired. The fix also falls back when the response is not JSON, with a new test.
@@ -92,6 +92,12 @@ Ten review agents each checked one area of a clean copy: a fresh-clone run, the 
 
 A second round of five reviewers checked the fixes. It found advice that was wrong for some abilities (Vyse's wall rises behind the player and cannot be broken), a missing agent (Veto), demo rounds that could not happen in VALORANT, and a brief that led with an old habit after a team had changed. All four were fixed, and the last one became the "Habit change" note. One reviewer planted 41 bugs and the tests missed 19, so tests were added for each. In a final run with new bugs added, every planted bug that could change a result was caught (46 of 46).
 
+### Air 8: a way straight to the main idea (29 December)
+
+- **Problem seen on the live demo:** it opens on Demo Comets, which has no habit change, so a visitor could miss the most useful feature.
+- **Air:** a demo-only link in the top bar, "See a team that changed its habit", with 2 Playwright tests that also cover keyboard, print and phone width.
+- **Review:** the change matched the spec. Every suite was re-run (37 pytest, 45 Vitest, 27 Playwright), and a check on the local real-data build confirmed that the link never appears there.
+
 ## What worked
 
 - **Specs with acceptance commands.** Every prompt ended with the exact test commands. Air ran them and reported results, which were then re-run independently.
@@ -112,4 +118,4 @@ A second round of five reviewers checked the fixes. It found advice that was wro
 ## Numbers
 
 - Full build: 817 series in about 6 minutes on a MacBook Air (4 processes).
-- Tests: 37 pytest, 45 Vitest, 25 Playwright, all passing at the time of writing.
+- Tests: 37 pytest, 45 Vitest, 27 Playwright, all passing at the time of writing.

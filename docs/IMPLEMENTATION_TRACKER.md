@@ -21,6 +21,6 @@ Statuses: NOT STARTED · IN PROGRESS · BLOCKED · COMPLETED · OUT OF SCOPE · 
 | T15 | Most repeated setup (pairs) | P1 | VERIFIED | Vitest + Playwright; Air 3–4 |
 | T16 | Op Watch tab | P1 | OUT OF SCOPE | separate blueprint in the brief |
 | T17 | Synthetic demo dataset | P2 | VERIFIED | pytest consistency + determinism; Air 5–6 |
-| T18 | Playwright E2E | P0 | VERIFIED | 25 tests on the demo build; first suite by Air session 7 |
+| T18 | Playwright E2E | P0 | VERIFIED | 27 tests on the demo build; first suite by Air session 7 |
 | T19 | README, AI_SHOWCASE.md, Devpost text, video | P0 | IN PROGRESS | docs done; Devpost text and video in progress |
 | T20 | Match brief (printable), grid references | P1 | VERIFIED | Vitest + Playwright |

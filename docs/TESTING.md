@@ -6,10 +6,10 @@ All tests run locally with no paid service, and none of them needs GRID data.
 |---|---|---|---|
 | Pipeline (pytest) | `cd pipeline && uv run --python 3.14 pytest` | 37 | Hand-made synthetic feeds, one full build from files, the demo generator |
 | Web unit (Vitest) | `cd web && npm test` | 45 | Synthetic objects |
-| End-to-end (Playwright, Chrome) | `cd web && npm run e2e` | 25 | Production build, synthetic demo |
+| End-to-end (Playwright, Chrome) | `cd web && npm run e2e` | 27 | Production build, synthetic demo |
 | Types | `cd web && npx tsc -b` | n/a | |
 
-Results last run on 28 Dec 2026: all passing.
+Results last run on 29 Dec 2026: all passing.
 
 ## What is covered
 
@@ -37,7 +37,7 @@ Results last run on 28 Dec 2026: all passing.
 
 ## Checked on the live demo site
 
-- 29 Dec 2026: the 25 Playwright tests pass in Chrome against the published address, and no `data/` folder is served.
+- 29 Dec 2026, before the habit-change link was added: the 25 Playwright tests at that time pass in Chrome against the published address, and no `data/` folder is served.
 
 ## Checked on the real GRID data (local only)
 
