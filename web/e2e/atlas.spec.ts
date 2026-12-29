@@ -33,6 +33,7 @@ test('opens on the self-scout team in demo mode, with nothing cut off', async ({
   await expect(page.locator('.spot .count').first()).toHaveText(/^\d+\/\d+$/)
   const overflow = await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)
   expect(overflow).toBeLessThanOrEqual(0)
+  await expect(page.getByText("Setup Atlas isn't endorsed by Riot Games")).toBeInViewport({ ratio: 1 })
 })
 
 test('headline, top hotspot and evidence rows all agree', async ({ page }) => {
