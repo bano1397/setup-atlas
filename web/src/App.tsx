@@ -130,6 +130,17 @@ export default function App() {
       </div>
     )
 
+  const habitTeam = index.value.demo ? index.value.teams.find((t) => t.name === 'Demo Tide') : undefined
+  const openHabitExample = () => {
+    if (!habitTeam) return
+    setTeamId(habitTeam.id)
+    setMap('quarry')
+    setView('map')
+    clearFilters()
+    deselect()
+    setQuery('')
+  }
+
   const grid = outline?.state === 'ready' ? mapGrid(outline.value) : null
   const cellOf = (h: Hotspot) => (grid ? cellName(grid, h.x, h.y) : '')
   const place = (h: Hotspot) => (cellOf(h) ? ` from ${cellOf(h)}` : '')
@@ -162,7 +173,10 @@ export default function App() {
 
   return (
     <>
-      <div hidden={!index.value.demo} role="status" className="demo-bar">Demo data: synthetic teams and maps, not real matches.</div>
+      <div hidden={!index.value.demo} className="demo-bar">
+        <span role="status">Demo data: synthetic teams and maps, not real matches.</span>
+        {habitTeam && <button className="link" onClick={openHabitExample}>See a team that changed its habit</button>}
+      </div>
       <div className="app">
         <nav className="side" aria-label="Team and map">
           <div className="brand"><span className="mark" aria-hidden>◆</span> Setup Atlas</div>

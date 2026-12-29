@@ -161,3 +161,5 @@ td:first-child { white-space: nowrap; }
   .brief { border: 0; max-width: none; }
   .brief li { break-inside: avoid; }
 }
+
+.demo-bar .link { color: inherit; margin-inline: 8px; white-space: normal; }
