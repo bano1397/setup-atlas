@@ -11,7 +11,7 @@ Setup Atlas has two parts and no server:
 flowchart LR
   A[GRID data repo clone<br/>val/*.jsonl.zst<br/>val-ability-supplements/*.jsonl.zst<br/>meta/*.csv] -->|stream, never decompress| B[pipeline: replay.py<br/>games, rounds, sides]
   A --> C[pipeline: supplement join<br/>grid_event_id]
-  B --> D[casts.py<br/>placeable utility casts]
+  B --> D[build.py<br/>join + defence filter]
   C --> D
   D --> E[cluster.py<br/>hotspots + distinct rounds]
   A --> F[outline.py<br/>map outline from density]
@@ -24,38 +24,22 @@ flowchart LR
 
 | Module | Responsibility |
 |---|---|
-| `io.py` | `stream_jsonl_zst(path)`; data dir from `STL_DATA_DIR` |
-| `catalog.py` | Ability catalogue: id → agent, category (placeable, recon, …) |
-| `meta.py` | Load `games.csv`: game → map, validity, teams, date |
-| `replay.py` | Walk a series feed: current game, round number, team sides per round, rolled-back games; emit `RoundInfo` and `AbilityEvent` |
-| `supplement.py` | Load supplement rows keyed by `grid_event_id`; choose position by quality rule |
-| `casts.py` | Join to `Cast(series, game, map, round, team, side, player, ability, x, y, z, view, quality)` |
-| `cluster.py` | Per (team, map, ability): greedy radius clustering; distinct-round counts; denominators |
+| `io.py` | `stream_jsonl_zst(path)`; data folder from `--data` or `STL_DATA_DIR` |
+| `catalog.py` | Ability catalogue: id to agent, name and kind (trap, wall, camera, deployable) |
+| `replay.py` | Walk a series feed: games, rounds, sides, ability uses. Drops rolled-back games, voided rounds and voided uses |
+| `supplement.py` | Position and aim keyed by `grid_event_id`, chosen by the quality rule |
+| `cluster.py` | Per ability: greedy 5 m clustering, distinct-round counts, mean aim |
 | `outline.py` | 1 m grid of occupied cells per map (all teams) |
-| `build.py` | CLI: `python -m setup_atlas build --teams ... --out derived/` |
+| `build.py` | `python -m setup_atlas build --data PATH --out ../derived [--team NAME] [--limit N]`; joins, filters to defence rounds, writes the JSON |
+| `demo.py` | Invented casts passed through the same clustering and evidence code |
 
-## Derived JSON contract (per map)
+## Output
 
-```json
-{
-  "map": "<map>",
-  "outline": {"cell": 100, "x0": 0, "y0": 0, "w": 0, "h": 0, "cells": "run-length or list"},
-  "teams": {
-    "<team_id>": {
-      "name": "<team>",
-      "defenceRounds": 0,
-      "maps": 0,
-      "hotspots": [
-        {"id": "h1", "ability": "<ability>", "agent": "<agent>", "x": 0, "y": 0,
-         "rounds": 0, "casts": 0, "aim": {"dx": 0, "dy": 0, "spread": 0},
-         "evidence": [{"series": "…", "game": 1, "round": 5, "player": "…"}]}
-      ]
-    }
-  }
-}
-```
+- `index.json`: teams, maps, thresholds, self-scout team, build statistics.
+- `maps/<map>.json`: outline as runs of cells.
+- `teams/<id>.json`: per map, the defence rounds of each game and the hotspots with their evidence rows.
 
-`derived/` holds results built from the licensed data. It is never committed or published (see the licence notes in the README).
+The types are in `web/src/types.ts`, and synthetic examples are in `web/public/demo/`. `derived/` holds results built from the licensed data and is never committed or published.
 
 ## Decisions
 
@@ -66,8 +50,7 @@ flowchart LR
 
 ## Testing
 
-- **pytest:** unit tests on hand-written synthetic feeds (not GRID data).
-- **Integration:** an optional test that runs only when `STL_DATA_DIR` exists.
+- **pytest:** unit tests and one full build on hand-written synthetic feeds (not GRID data).
 - **Vitest:** UI logic.
 - **Playwright:** end-to-end against the built app using a synthetic fixture.
 
@@ -76,4 +59,4 @@ flowchart LR
 - No secrets.
 - No runtime network calls.
 - No user input sent anywhere.
-- A pre-commit check blocks `.zst`, `.jsonl` and `derived/` from being committed.
+- `.gitignore` blocks `.zst`, `.jsonl` and `derived/`.

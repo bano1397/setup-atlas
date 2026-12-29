@@ -9,7 +9,7 @@ def outline(points: Iterable[tuple[float, float]], cell: int = CELL_CM, min_hits
     hits: Counter[tuple[int, int]] = Counter((int(x // cell), int(y // cell)) for x, y in points)
     keep = sorted(k for k, v in hits.items() if v >= min_hits)
     if not keep:
-        return {"cell": cell, "x0": 0, "y0": 0, "w": 0, "h": 0, "rows": []}
+        return {"cell": cell, "x0": 0, "y0": 0, "w": 0, "h": 0, "runs": []}
     x0 = min(k[0] for k in keep); y0 = min(k[1] for k in keep)
     w = max(k[0] for k in keep) - x0 + 1; h = max(k[1] for k in keep) - y0 + 1
     rows: dict[int, list[int]] = {}

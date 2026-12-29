@@ -2,11 +2,10 @@ import type { Hotspot, TeamMap } from './types'
 
 export const MIN_DEFENCE_ROUNDS = 8
 export const MIN_MAPS = 2
-export const SELF_SCOUT_TEAM = 'Cloud9 GC'
 
 export type EvidenceLevel = 'insufficient' | 'emerging' | 'strong'
 
-/** A sample is usable only with enough defence rounds AND more than one map played. */
+/** A sample is usable only with enough defence rounds AND more than one game played. */
 export function sampleIsUsable(tm: Pick<TeamMap, 'defenceRounds' | 'maps'>): boolean {
   return tm.defenceRounds >= MIN_DEFENCE_ROUNDS && tm.maps >= MIN_MAPS
 }
@@ -32,13 +31,15 @@ export function percent(h: Pick<Hotspot, 'rounds'>, tm: Pick<TeamMap, 'defenceRo
   return `${Math.round(share(h, tm) * 100)}%`
 }
 
-export function headline(team: string, map: string, tm: TeamMap): string {
+/** One sentence about the top visible hotspot. `cell` is its map grid reference. */
+export function headline(who: string, map: string, tm: TeamMap, top: Hotspot | undefined, cell: string): string {
+  const games = `${tm.maps} game${tm.maps === 1 ? '' : 's'}`
   if (!sampleIsUsable(tm)) {
-    return `Not enough evidence for ${team} on ${titleCase(map)}: ${tm.defenceRounds} defence rounds over ${tm.maps} map${tm.maps === 1 ? '' : 's'} (need ${MIN_DEFENCE_ROUNDS}+ rounds and ${MIN_MAPS}+ maps).`
+    return `Not enough evidence for ${who} on ${titleCase(map)}: ${tm.defenceRounds} defence rounds over ${games} (need ${MIN_DEFENCE_ROUNDS}+ rounds and ${MIN_MAPS}+ games).`
   }
-  const top = tm.hotspots[0]
-  if (!top) return `${team} placed no tracked sentinel utility on ${titleCase(map)} defence in ${tm.defenceRounds} rounds.`
-  return `${team} places ${top.agent} ${top.abilityName} at this spot in ${fraction(top, tm)} defence rounds (${percent(top, tm)}) on ${titleCase(map)}, across ${tm.maps} maps.`
+  if (!tm.hotspots.length) return `${who} placed no tracked sentinel utility on ${titleCase(map)} defence in ${tm.defenceRounds} rounds.`
+  if (!top) return `No placement by ${who} on ${titleCase(map)} matches the utility type and minimum rounds you chose.`
+  return `${who} uses ${top.agent} ${top.abilityName}${cell && ` from ${cell}`} in ${fraction(top, tm)} defence rounds (${percent(top, tm)}) on ${titleCase(map)}, across ${games}.`
 }
 
 export function titleCase(s: string): string {

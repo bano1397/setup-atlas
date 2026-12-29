@@ -1,1728 +1,2050 @@
 {
-  "id": "demo-4",
-  "maps": {
-    "demo-harbor": {
-      "defenceRoundDates": [
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-04",
-        "2026-01-04",
-        "2026-01-04",
-        "2026-01-04",
-        "2026-01-04",
-        "2026-01-05",
-        "2026-01-05",
-        "2026-01-05",
-        "2026-01-05",
-        "2026-01-05",
-        "2026-01-06",
-        "2026-01-06",
-        "2026-01-06",
-        "2026-01-06",
-        "2026-01-06"
-      ],
-      "defenceRounds": 32,
-      "enoughEvidence": true,
-      "hotspots": [
-        {
-          "ability": "trapwire",
-          "abilityName": "Trapwire",
-          "agent": "Cypher",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 20,
-          "evidence": [
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-06",
-              "game": 6,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-06",
-              "game": 6,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-06",
-              "game": 6,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            }
-          ],
-          "id": "demo-harbor-0",
-          "kind": "trap",
-          "rounds": 20,
-          "x": 1000,
-          "y": 1000
-        },
-        {
-          "ability": "cyber-cage",
-          "abilityName": "Cyber Cage",
-          "agent": "Cypher",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 10,
-          "evidence": [
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-06",
-              "game": 6,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            }
-          ],
-          "id": "demo-harbor-1",
-          "kind": "deployable",
-          "rounds": 10,
-          "x": 1800,
-          "y": 2000
-        },
-        {
-          "ability": "spycam",
-          "abilityName": "Spycam",
-          "agent": "Cypher",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 8,
-          "evidence": [
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            }
-          ],
-          "id": "demo-harbor-2",
-          "kind": "camera",
-          "rounds": 8,
-          "x": 3200,
-          "y": 1500
-        },
-        {
-          "ability": "alarmbot",
-          "abilityName": "Alarmbot",
-          "agent": "Killjoy",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 6,
-          "evidence": [
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-04",
-              "game": 4,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-05",
-              "game": 5,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-06",
-              "game": 6,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            }
-          ],
-          "id": "demo-harbor-3",
-          "kind": "trap",
-          "rounds": 6,
-          "x": 4600,
-          "y": 1200
-        },
-        {
-          "ability": "nanoswarm",
-          "abilityName": "Nanoswarm",
-          "agent": "Killjoy",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 5,
-          "evidence": [
-            {
-              "date": "2026-01-06",
-              "game": 6,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-06",
-              "game": 6,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-0"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-0"
-            }
-          ],
-          "id": "demo-harbor-4",
-          "kind": "trap",
-          "rounds": 5,
-          "x": 5400,
-          "y": 2200
-        }
-      ],
-      "maps": 6
+ "id": "demo-4",
+ "maps": {
+  "foundry": {
+   "defenceGames": [
+    {
+     "date": "2026-01-11",
+     "game": 1,
+     "rounds": 10,
+     "series": "demo-series-02"
     },
-    "demo-quarry": {
-      "defenceRoundDates": [
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-01",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-02",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03",
-        "2026-01-03"
-      ],
-      "defenceRounds": 36,
-      "enoughEvidence": true,
-      "hotspots": [
-        {
-          "ability": "trapwire",
-          "abilityName": "Trapwire",
-          "agent": "Cypher",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 23,
-          "evidence": [
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 10,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 12,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 9,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 11,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 10,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 9,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 11,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 10,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 12,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 8,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 8,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 7,
-              "series": "demo-series-3-1"
-            }
-          ],
-          "id": "demo-quarry-0",
-          "kind": "trap",
-          "rounds": 23,
-          "x": 1000,
-          "y": 1000
-        },
-        {
-          "ability": "cyber-cage",
-          "abilityName": "Cyber Cage",
-          "agent": "Cypher",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 11,
-          "evidence": [
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 7,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 12,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 9,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 7,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-1"
-            }
-          ],
-          "id": "demo-quarry-1",
-          "kind": "deployable",
-          "rounds": 11,
-          "x": 1800,
-          "y": 2000
-        },
-        {
-          "ability": "spycam",
-          "abilityName": "Spycam",
-          "agent": "Cypher",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 9,
-          "evidence": [
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 10,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 7,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 1,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 5,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 8,
-              "series": "demo-series-3-1"
-            }
-          ],
-          "id": "demo-quarry-2",
-          "kind": "camera",
-          "rounds": 9,
-          "x": 3200,
-          "y": 1700
-        },
-        {
-          "ability": "alarmbot",
-          "abilityName": "Alarmbot",
-          "agent": "Killjoy",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 7,
-          "evidence": [
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 10,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 3,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 12,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 11,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 4,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 6,
-              "series": "demo-series-3-1"
-            }
-          ],
-          "id": "demo-quarry-3",
-          "kind": "trap",
-          "rounds": 7,
-          "x": 4600,
-          "y": 1200
-        },
-        {
-          "ability": "nanoswarm",
-          "abilityName": "Nanoswarm",
-          "agent": "Killjoy",
-          "aim": {
-            "concentration": 1,
-            "dx": 1,
-            "dy": 0
-          },
-          "casts": 5,
-          "evidence": [
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 11,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 12,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-03",
-              "game": 3,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 11,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-02",
-              "game": 2,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 2,
-              "series": "demo-series-3-1"
-            },
-            {
-              "date": "2026-01-01",
-              "game": 1,
-              "opponent": "Demo Falcons",
-              "players": [
-                "Demo Pilot 4-1",
-                "Demo Pilot 4-2",
-                "Demo Pilot 4-3",
-                "Demo Pilot 4-4",
-                "Demo Pilot 4-5"
-              ],
-              "round": 8,
-              "series": "demo-series-3-1"
-            }
-          ],
-          "id": "demo-quarry-4",
-          "kind": "trap",
-          "rounds": 5,
-          "x": 5400,
-          "y": 2200
-        }
-      ],
-      "maps": 3
+    {
+     "date": "2026-01-17",
+     "game": 2,
+     "rounds": 8,
+     "series": "demo-series-03"
+    },
+    {
+     "date": "2026-01-25",
+     "game": 1,
+     "rounds": 12,
+     "series": "demo-series-06"
+    },
+    {
+     "date": "2026-02-08",
+     "game": 1,
+     "rounds": 12,
+     "series": "demo-series-08"
+    },
+    {
+     "date": "2026-02-22",
+     "game": 2,
+     "rounds": 11,
+     "series": "demo-series-11"
     }
+   ],
+   "defenceRounds": 53,
+   "enoughEvidence": true,
+   "hotspots": [
+    {
+     "ability": "shear",
+     "abilityName": "Shear",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.967,
+      "dx": -1.0,
+      "dy": 0.007
+     },
+     "casts": 21,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 22,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "foundry-0",
+     "kind": "wall",
+     "rounds": 19,
+     "x": 3972,
+     "y": 2503
+    },
+    {
+     "ability": "arc-rose",
+     "abilityName": "Arc Rose",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.947,
+      "dx": -0.938,
+      "dy": -0.348
+     },
+     "casts": 20,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 22,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 22,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "foundry-1",
+     "kind": "deployable",
+     "rounds": 19,
+     "x": 4785,
+     "y": 2892
+    },
+    {
+     "ability": "arc-rose",
+     "abilityName": "Arc Rose",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.94,
+      "dx": -0.623,
+      "dy": -0.782
+     },
+     "casts": 15,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 23,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "foundry-2",
+     "kind": "deployable",
+     "rounds": 15,
+     "x": 7637,
+     "y": 2396
+    },
+    {
+     "ability": "razorvine",
+     "abilityName": "Razorvine",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.966,
+      "dx": -0.759,
+      "dy": -0.651
+     },
+     "casts": 13,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 23,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "foundry-3",
+     "kind": "trap",
+     "rounds": 12,
+     "x": 6742,
+     "y": 1685
+    },
+    {
+     "ability": "razorvine",
+     "abilityName": "Razorvine",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.931,
+      "dx": -0.971,
+      "dy": -0.238
+     },
+     "casts": 10,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-08"
+      }
+     ],
+     "id": "foundry-4",
+     "kind": "trap",
+     "rounds": 9,
+     "x": 3637,
+     "y": 4191
+    },
+    {
+     "ability": "shear",
+     "abilityName": "Shear",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.982,
+      "dx": -0.991,
+      "dy": -0.133
+     },
+     "casts": 9,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "foundry-5",
+     "kind": "wall",
+     "rounds": 9,
+     "x": 3408,
+     "y": 4497
+    }
+   ],
+   "maps": 5
   },
-  "name": "Demo Comets"
+  "quarry": {
+   "defenceGames": [
+    {
+     "date": "2026-01-11",
+     "game": 2,
+     "rounds": 11,
+     "series": "demo-series-02"
+    },
+    {
+     "date": "2026-01-17",
+     "game": 1,
+     "rounds": 9,
+     "series": "demo-series-03"
+    },
+    {
+     "date": "2026-01-25",
+     "game": 2,
+     "rounds": 12,
+     "series": "demo-series-06"
+    },
+    {
+     "date": "2026-02-08",
+     "game": 2,
+     "rounds": 12,
+     "series": "demo-series-08"
+    },
+    {
+     "date": "2026-02-22",
+     "game": 1,
+     "rounds": 7,
+     "series": "demo-series-11"
+    }
+   ],
+   "defenceRounds": 51,
+   "enoughEvidence": true,
+   "hotspots": [
+    {
+     "ability": "razorvine",
+     "abilityName": "Razorvine",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.947,
+      "dx": 0.015,
+      "dy": -1.0
+     },
+     "casts": 26,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 1,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 6,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 7,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 11,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 12,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "quarry-0",
+     "kind": "trap",
+     "rounds": 24,
+     "x": 7252,
+     "y": 3498
+    },
+    {
+     "ability": "shear",
+     "abilityName": "Shear",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.972,
+      "dx": -0.033,
+      "dy": -0.999
+     },
+     "casts": 24,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 1,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 6,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 7,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 11,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 12,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "quarry-1",
+     "kind": "wall",
+     "rounds": 23,
+     "x": 7399,
+     "y": 3328
+    },
+    {
+     "ability": "arc-rose",
+     "abilityName": "Arc Rose",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.972,
+      "dx": -0.311,
+      "dy": -0.95
+     },
+     "casts": 22,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 1,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 6,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 11,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 12,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-11"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "quarry-2",
+     "kind": "deployable",
+     "rounds": 22,
+     "x": 6604,
+     "y": 4590
+    },
+    {
+     "ability": "arc-rose",
+     "abilityName": "Arc Rose",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.959,
+      "dx": -0.62,
+      "dy": -0.784
+     },
+     "casts": 9,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 5,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "quarry-3",
+     "kind": "deployable",
+     "rounds": 9,
+     "x": 2088,
+     "y": 4548
+    },
+    {
+     "ability": "razorvine",
+     "abilityName": "Razorvine",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.938,
+      "dx": -0.076,
+      "dy": -0.997
+     },
+     "casts": 9,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-01-25",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-06"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 3,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-22",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-11"
+      }
+     ],
+     "id": "quarry-4",
+     "kind": "trap",
+     "rounds": 9,
+     "x": 1182,
+     "y": 3821
+    },
+    {
+     "ability": "shear",
+     "abilityName": "Shear",
+     "agent": "Vyse",
+     "aim": {
+      "concentration": 0.982,
+      "dx": -0.017,
+      "dy": -1.0
+     },
+     "casts": 5,
+     "evidence": [
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-11",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 22,
+       "series": "demo-series-02"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Tide",
+       "players": [
+        "Lanterns Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 2,
+       "series": "demo-series-08"
+      },
+      {
+       "date": "2026-02-08",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Lanterns Flex"
+       ],
+       "round": 10,
+       "series": "demo-series-08"
+      }
+     ],
+     "id": "quarry-5",
+     "kind": "wall",
+     "rounds": 5,
+     "x": 4422,
+     "y": 2849
+    }
+   ],
+   "maps": 5
+  }
+ },
+ "name": "Demo Lanterns"
 }

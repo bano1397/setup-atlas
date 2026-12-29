@@ -1,6 +1,8 @@
 from setup_atlas.replay import replay
 from tests.fakefeed import env, ev, start_game, start_round, use
 
+SIDES = {"t1": "defender", "t2": "attacker"}
+
 
 def test_rounds_sides_and_uses():
     e1, u1 = use("trapwire", "a", "defender")
@@ -43,3 +45,33 @@ def test_round_side_is_authoritative_over_cast_side():
     _, u = use("trapwire", "a", "defender")
     r = replay("s1", [start_game("g1"), start_round(12, {"a": "attacker"}), u])
     assert r.round_sides[("g1", "a")][r.uses[0].round_no] == "attacker"
+
+
+def void(kind, original):
+    return env({**ev(kind), "revertedEventId": original["id"]})
+
+
+def test_voided_round_and_its_casts_are_dropped_and_the_replayed_round_counts():
+    first, second, again = (start_round(n, SIDES) for n in (1, 2, 2))
+    kept, a = use("trapwire", "t1", "defender")
+    lost, b = use("trapwire", "t1", "defender")
+    replayed, c = use("trapwire", "t1", "defender")
+    r = replay("s", [start_game("g1"), first, a, second, b,
+                     void("game-!started-round", second["events"][0]), again, c])
+    assert r.rounds_on_side("g1", "t1", "defender") == {1, 2}
+    assert [(u.event_id, u.round_no) for u in r.uses] == [(kept["id"], 1), (replayed["id"], 2)]
+
+
+def test_round_voided_and_never_replayed_leaves_the_denominator():
+    first, second = start_round(1, SIDES), start_round(2, SIDES)
+    late, a = use("trapwire", "t1", "defender")
+    r = replay("s", [start_game("g1"), first, second, void("game-!started-round", second["events"][0]), a])
+    assert r.rounds_on_side("g1", "t1", "defender") == {1}
+    assert [u.round_no for u in r.uses] == [1]  # play resumed in round 1
+
+
+def test_voided_ability_use_is_dropped():
+    one, a = use("trapwire", "t1", "defender")
+    two, b = use("trapwire", "t1", "defender")
+    r = replay("s", [start_game("g1"), start_round(1, SIDES), a, b, void("player-!used-ability", one)])
+    assert [u.event_id for u in r.uses] == [two["id"]]

@@ -9,4 +9,4 @@ def test_runs_cover_kept_cells_only():
 
 
 def test_empty():
-    assert outline([])["w"] == 0
+    assert outline([]) == {"cell": 100, "x0": 0, "y0": 0, "w": 0, "h": 0, "runs": []}

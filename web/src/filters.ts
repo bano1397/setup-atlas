@@ -23,17 +23,14 @@ export function filterHotspot(h: Hotspot, filters: Filters): Hotspot | null {
 }
 
 export function filterTeamMap(tm: TeamMap, filters: Filters): TeamMap {
-  const defenceRoundDates = tm.defenceRoundDates.filter(date => dateInRange(date, filters))
+  const defenceGames = tm.defenceGames.filter(g => dateInRange(g.date, filters))
   const result = {
     ...tm,
-    defenceRoundDates,
-    defenceRounds: defenceRoundDates.length,
+    defenceGames,
+    defenceRounds: defenceGames.reduce((n, g) => n + g.rounds, 0),
+    maps: defenceGames.length,
     hotspots: tm.hotspots.map(h => filterHotspot(h, filters))
       .filter((h): h is Hotspot => h !== null).sort((a, b) => b.rounds - a.rounds),
-  }
-  if (filters.from || filters.to) {
-    result.maps = new Set(result.hotspots.flatMap(h =>
-      h.evidence.map(e => JSON.stringify([e.series, e.game])))).size
   }
   return { ...result, enoughEvidence: sampleIsUsable(result) }
 }

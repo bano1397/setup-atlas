@@ -28,7 +28,9 @@ def choose(row: dict) -> Placement | None:
         src = row.get("interpolated")
         if not src:
             return None
-    p, v = src["position"], src["view"]
+    p, v = src.get("position"), src.get("view")
+    if not p or not v:
+        return None
     return Placement(p["x"], p["y"], p.get("z", 0.0), v["x"], v["y"], q)
 
 

@@ -25,6 +25,8 @@ _ROWS = [
     ("rendezvous", "Chamber", "Rendezvous", "deployable"),
     ("sonic-sensor", "Deadlock", "Sonic Sensor", "trap"),
     ("barrier-mesh", "Deadlock", "Barrier Mesh", "wall"),
+    ("chokehold", "Veto", "Chokehold", "trap"),
+    ("interceptor", "Veto", "Interceptor", "deployable"),
     ("barrier-orb", "Sage", "Barrier Orb", "wall"),
 ]
 

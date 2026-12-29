@@ -7,7 +7,7 @@ const hs = (rounds: number, kind: Hotspot['kind'] = 'trap'): Hotspot => ({
   x: 0, y: 0, rounds, casts: rounds, aim: { dx: 1, dy: 0, concentration: 1 }, evidence: [],
 })
 const tm = (defenceRounds: number, maps: number, hotspots: Hotspot[] = []): TeamMap => ({
-  defenceRoundDates: [], defenceRounds, maps, enoughEvidence: true, hotspots,
+  defenceGames: [], defenceRounds, maps, enoughEvidence: true, hotspots,
 })
 
 describe('sample rule', () => {
@@ -35,19 +35,22 @@ describe('numbers', () => {
   it('levels', () => {
     expect(evidenceLevel(hs(6), tm(12, 2))).toBe('strong')
     expect(evidenceLevel(hs(3), tm(12, 2))).toBe('emerging')
+    expect(evidenceLevel(hs(8), tm(20, 2))).toBe('strong') // exactly 40%
+    expect(evidenceLevel(hs(7), tm(20, 2))).toBe('emerging')
   })
 })
 
 describe('headline', () => {
-  it('states the count, the share and the map count', () => {
-    expect(headline('Team A', 'harbor', tm(40, 5, [hs(18)]))).toBe(
-      'Team A places Cypher Trapwire at this spot in 18/40 defence rounds (45%) on Harbor, across 5 maps.')
+  it('states the place, the count, the share and the number of games', () => {
+    expect(headline('Team A', 'harbor', tm(40, 5, [hs(18)]), hs(18), 'C3')).toBe(
+      'Team A uses Cypher Trapwire from C3 in 18/40 defence rounds (45%) on Harbor, across 5 games.')
   })
   it('refuses to claim on a small sample', () => {
-    expect(headline('Team A', 'sunset', tm(12, 1, [hs(6)]))).toMatch(/^Not enough evidence/)
+    expect(headline('Team A', 'sunset', tm(12, 1, [hs(6)]), hs(6), 'C3')).toMatch(/^Not enough evidence.* 1 game /)
   })
-  it('handles no hotspots', () => {
-    expect(headline('Team A', 'abyss', tm(9, 2))).toMatch(/placed no tracked/)
+  it('handles no hotspots, and hotspots hidden by the filters', () => {
+    expect(headline('Team A', 'abyss', tm(9, 2), undefined, '')).toMatch(/placed no tracked/)
+    expect(headline('Team A', 'abyss', tm(9, 2, [hs(4)]), undefined, '')).toMatch(/^No placement .* matches/)
   })
 })
 

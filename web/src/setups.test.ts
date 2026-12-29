@@ -6,7 +6,7 @@ import type { Hotspot, TeamMap } from './types'
 function fixture(sets: string[][]): TeamMap {
   const ids = [...new Set(sets.flat())]
   return {
-    maps: 3, defenceRounds: 20, defenceRoundDates: [], enoughEvidence: true,
+    maps: 3, defenceRounds: 20, defenceGames: [], enoughEvidence: true,
     hotspots: ids.map(id => ({
       id, ability: id, abilityName: id, agent: 'Synthetic', kind: 'trap',
       x: 0, y: 0, rounds: 10, casts: 10,

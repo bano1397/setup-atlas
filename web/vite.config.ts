@@ -11,12 +11,13 @@ function stripLicensedData(): Plugin {
     name: 'strip-licensed-data',
     apply: 'build',
     closeBundle() {
-      rmSync(resolve(__dirname, 'dist/data'), { recursive: true, force: true })
+      rmSync(resolve(import.meta.dirname, 'dist/data'), { recursive: true, force: true })
     },
   }
 }
 
 export default defineConfig({
+  base: './', // relative paths, so the build also works from a sub-folder
   plugins: [react(), stripLicensedData()],
   test: {
     environment: 'jsdom',

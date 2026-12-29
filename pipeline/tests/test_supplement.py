@@ -24,3 +24,7 @@ def test_index_skips_not_in_grid():
     rows = [{"in_grid": False, "grid_event_id": None, "quality": "ok", "interpolated": frame(0, 1)},
             {"in_grid": True, "grid_event_id": "e9", "quality": "ok", "interpolated": frame(0, 2)}]
     assert list(index(rows)) == ["e9"]
+
+
+def test_row_without_a_position_is_skipped():
+    assert choose({"quality": "ok", "interpolated": {"position": None, "view": {"x": 1, "y": 0}}}) is None

@@ -1,8 +1,8 @@
 # AI workflow showcase
 
-Results computed from the licensed GRID data are described here without their figures, because the licence does not allow publishing them. The figures are in the local build log and can be shown to judges.
+Team and player results computed from the licensed GRID data are described here without their figures. The figures can be shown to judges.
 
-How Setup Atlas was built with AI agents, written from a dated log kept during the build. Everything here happened; nothing is estimated or invented.
+How Setup Atlas was built with AI agents, written from a dated log kept during the build. Everything here happened, including the mistakes. The prompts given to JetBrains Air are in [docs/AIR_PROMPTS.md](docs/AIR_PROMPTS.md).
 
 ## Tools
 
@@ -16,11 +16,11 @@ The workflow: write a precise spec, let Air implement it, then review the diff, 
 
 ## One rule for every prompt: licensed data stays local
 
-The GRID data may not go to third-party services. Every Air prompt began with:
+We kept raw GRID data away from the coding agents. JetBrains Air was instructed:
 
 > Never open, read or print anything under grid-data/ or setup-atlas/derived/ (licensed data); use only synthetic data in tests.
 
-Air respected this in all seven sessions; each change was checked to touch only source and test files. Claude Code worked under the same rule: it only ever saw counts and aggregates printed by local scripts, never raw event lines.
+Its diffs touched only source, test and demo files. Claude Code ran the local scripts and checked the local app, so it saw derived results, but was not given raw event files to read.
 
 ## The sessions
 
@@ -40,7 +40,7 @@ Air respected this in all seven sessions; each change was checked to touch only 
 
 - **Air:** round dates in the build, a pure `filters.ts` with tests, and Player / From / To controls.
 - **Review:** the logic was right (the player filter changes n, never N). **Gap found:** with a date range set, the "2+ games" check still counted games outside the range.
-- **Real-data check:** the Player list usually has one name. Not a bug: these abilities belong to sentinel agents, usually one player per team (most team-maps show a single player).
+- **Player list:** often only one name. Not a bug: these abilities belong to sentinel agents, usually one player per team.
 
 ### Air 3: most repeated setup, and the date-filter gap
 
@@ -49,21 +49,21 @@ Air respected this in all seven sessions; each change was checked to touch only 
 
 ### Air 4: pairs and rank labels (follow-up written from that evidence)
 
-- **Air:** switched to pair counting and labelled each item "ability #rank", matching the map numbers.
-- **Result:** on the same team-map, the setup's round count rose about fivefold, and the two spots are now told apart by their map numbers.
+- **Air:** switched to pair counting and labelled each item "ability #rank", where the number is its rank by round count.
+- **Result:** on the same team-map, the setup's round count rose clearly, and the two spots had different rank labels.
 
 ### Air 5: synthetic demo dataset
 
 - **Why:** the licence forbids publishing the data or anything derived from it, so the public repo needs invented data to run.
 - **Air:** a seeded generator with fictional teams, players and maps in the real JSON format, a CLI command, tests, a `/data` → `/demo` fallback and a "Demo data" banner.
 - **Review:** no real team, player or map names in the output; the production build keeps the demo and still strips licensed data.
-- **Bug found in the browser (fixed by hand):** the Vite dev server answers a missing `/data/index.json` with `index.html` and HTTP 200, so the 404-only fallback never fired. The fix also falls back when the response is not JSON, with a new test.
+- **Bug found in the browser (fixed by Claude Code):** the Vite dev server answers a missing `/data/index.json` with `index.html` and HTTP 200, so the 404-only fallback never fired. The fix also falls back when the response is not JSON, with a new test.
 
 ### Air 6: making the demo believable (follow-up)
 
 - **Problems seen in the browser:** all hotspots in one clump at the edge of the map, a fake-looking 12/12 (100%), an empty screen on load, and a footer with no number.
 - **Air:** fixed all four. It asked permission before editing a test outside the stated scope, and it was approved.
-- **Review:** that test edit did not land. The test still assumed 2 games, so the subset check failed. The generator was correct; the test line was rewritten by hand to compute the expected rounds from the game count.
+- **Review:** that test edit did not land. The test still assumed 2 games, so the subset check failed. The generator was correct; Claude Code rewrote the test line to compute the expected rounds from the game count.
 
 ### Air 7: Playwright end-to-end tests
 
@@ -79,6 +79,19 @@ Air respected this in all seven sessions; each change was checked to touch only 
 - Every test also fails on any console error.
 - **Review:** re-run, 7 passed in 2.5 s. The assertions check behaviour, not just page loads.
 
+### After Air: the audit round (Claude Code, 28 December)
+
+Ten review agents each checked one area of a clean copy: a fresh-clone run, the pipeline, the web logic, design, accessibility, licence, docs, requirements, a skeptical judge, and test quality. They only reported; the fixes were made and re-tested afterwards.
+
+- **Planted bugs:** one agent broke the code 15 times on purpose. The tests caught only 5. The missing cases now have tests.
+- **Voided rounds:** GRID can void a round or an ability use after the fact. The pipeline ignored that and could count a round that never stood. It now drops exactly the voided events.
+- **The "2+ games" rule** could count games the wrong way under a date filter. Every game now carries its own round count.
+- **A slow network answer** for one team could replace the team the user had since opened.
+- **A new end-to-end test** found that one hotspot's aim cone was blocking clicks on its neighbour.
+- **Added:** the match brief, grid references, and a demo dataset that runs through the real clustering code.
+
+A second round of five reviewers checked the fixes. It found advice that was wrong for some abilities (Vyse's wall rises behind the player and cannot be broken), a missing agent (Veto), demo rounds that could not happen in VALORANT, and a brief that led with an old habit after a team had changed. All four were fixed, and the last one became the "Habit change" note. One reviewer planted 41 bugs and the tests missed 19, so tests were added for each. In a final run with new bugs added, every planted bug that could change a result was caught (46 of 46).
+
 ## What worked
 
 - **Specs with acceptance commands.** Every prompt ended with the exact test commands. Air ran them and reported results, which were then re-run independently.
@@ -91,12 +104,12 @@ Air respected this in all seven sessions; each change was checked to touch only 
 |---|---|---|
 | Date filter still counted games outside the range | Code review | Air (session 3) |
 | Exact-set matching gave weak, rare results | Count on real data | Air (session 4) |
-| Duplicate labels ("Razorvine + Razorvine") | Browser | Air (session 4) |
-| Demo fallback broken in the dev server | Browser | Hand fix + test |
+| Duplicate labels (the same ability name twice) | Browser | Air (session 4) |
+| Demo fallback broken in the dev server | Browser | Claude Code, with a new test |
 | Demo hotspots off the map, 100% numbers | Browser | Air (session 6) |
-| Approved test edit did not land | Re-running pytest | Hand fix |
+| Approved test edit did not land | Re-running pytest | Claude Code |
 
 ## Numbers
 
-- Full build: 817 series, all but one placeable defence cast joined to a position, about 13 minutes on a MacBook Air.
-- Tests: 23 pytest, 26 Vitest, 7 Playwright, all passing at the time of writing.
+- Full build: 817 series in about 6 minutes on a MacBook Air (4 processes).
+- Tests: 37 pytest, 45 Vitest, 25 Playwright, all passing at the time of writing.

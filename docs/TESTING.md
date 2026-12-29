@@ -1,50 +1,47 @@
 # Testing
 
-All tests run locally on a MacBook Air with no network access and no paid service.
+All tests run locally with no paid service, and none of them needs GRID data.
 
 | Suite | Command | Count | Runs on |
 |---|---|---|---|
-| Pipeline (pytest) | `cd pipeline && uv run --python 3.14 pytest` | 23 | Hand-made synthetic feeds and the demo generator |
-| Web unit (Vitest) | `cd web && npx vitest run` | 26 | Synthetic objects |
-| End-to-end (Playwright, Chromium) | `cd web && npx playwright test` | 7 | Production build, synthetic demo dataset |
+| Pipeline (pytest) | `cd pipeline && uv run --python 3.14 pytest` | 37 | Hand-made synthetic feeds, one full build from files, the demo generator |
+| Web unit (Vitest) | `cd web && npm test` | 45 | Synthetic objects |
+| End-to-end (Playwright, Chrome) | `cd web && npm run e2e` | 25 | Production build, synthetic demo |
 | Types | `cd web && npx tsc -b` | n/a | |
 
-Results last run on 5 Dec 2026: all passing.
+Results last run on 28 Dec 2026: all passing.
 
 ## What is covered
 
 **Pipeline**
-- Feed replay: games, round numbers, team sides, rollbacks, feed restarts.
-- Supplement position choice by quality flag.
-- Clustering: distinct-round counting (two casts in one round count once), determinism, aim direction.
-- Map outline from position density.
-- Build rule: enough evidence needs 8+ defence rounds and 2+ games; round dates written per round.
-- Demo generator: deterministic output, every hotspot's rounds inside its team's defence rounds, evidence rows equal to the round count, one team-map under the minimum.
+- Feed replay: games, rounds, sides, feed restarts, rolled-back games, voided rounds (replayed or not) and voided ability uses.
+- A full build from compressed files: invalid sessions excluded, the round side wins over the cast's own label, the right opponent, exact cluster centre, exact n and N.
+- Evidence rule: 8+ defence rounds and 2+ games; games without defence rounds do not count.
+- Clear errors for a wrong path or a team name with no matches, without overwriting an earlier build.
+- Position choice by quality, clustering, aim direction, map outline.
+- Demo: deterministic, consistent, and identical to the committed files.
 
 **Web**
-- Evidence rules: sample threshold, share never above 100% (throws), evidence level, headline wording.
-- Filters: inclusive dates, player filter changes n but not N, filtered game count.
-- Most repeated setup: pair counting once per round, ties, null when nothing repeats.
-- Data loading: falls back to the demo on a 404 and when a dev server answers with HTML.
+- Sample threshold, evidence levels at the boundary, headline wording, share never above 100%.
+- Filters: inclusive dates, player changes n but not N, games counted correctly, hotspots re-sorted.
+- Setup pairs, habit change, match brief habits and partners, grid references.
+- Data loading: demo fallback, server errors, and production builds never asking for licensed data.
 
-**End-to-end**
-- Demo banner and first team on load; hotspots labelled n/N.
-- Evidence table rows equal n for the top hotspot.
-- Setup card selects a hotspot.
-- Every player filter keeps n the same or lower and N unchanged.
-- Date range with no games shows an empty state.
-- Under-minimum team-map shows the warning headline.
-- Keyboard: Tab to a hotspot, Enter opens it.
-- Any console or page error fails the test.
+**End-to-end** (every test also fails on any console error)
+- Headline, map label, grid cell, panel and evidence rows all agree.
+- The setup card highlights exactly the two hotspots it names, even when filters hid them.
+- Thin samples show no percentage, setup or brief.
+- Empty and reversed dates are explained; filters clear.
+- A slow answer for an old team never replaces the current one.
+- Keyboard: Tab, Enter, Escape with focus return, arrow keys on map tabs. Teams stay reachable at 200% zoom size.
 
 ## Checked on the real GRID data (local only)
 
-- Full build of 817 series: all but one placeable defence cast joined; the numerator-subset assertion passes; 1 cast dropped for a side mismatch.
-- The UI was checked in a browser on several teams and maps; no console errors.
+- Full build of 817 series (28 Dec 2026): every n equals its evidence rows and never exceeds N.
+- 274 team-map pages opened in the browser: no errors, headline and top hotspot agree, no hotspot outside the map.
 
 ## Not tested
 
-- Browsers other than Chromium.
-- Screen readers (keyboard access is tested; announcements are not).
-- Very small screens below 760 px wide (layout exists, not tested).
-- Hosting: the app has only been run locally.
+- Browsers other than Chrome, and Windows or Linux.
+- Screen readers (roles, names and keyboard use are tested; announcements are not).
+- Phone-size screens beyond a basic layout check.

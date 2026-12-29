@@ -1,0 +1,2456 @@
+{
+ "id": "demo-5",
+ "maps": {
+  "foundry": {
+   "defenceGames": [
+    {
+     "date": "2026-01-10",
+     "game": 2,
+     "rounds": 12,
+     "series": "demo-series-01"
+    },
+    {
+     "date": "2026-01-17",
+     "game": 2,
+     "rounds": 12,
+     "series": "demo-series-03"
+    },
+    {
+     "date": "2026-01-24",
+     "game": 2,
+     "rounds": 10,
+     "series": "demo-series-05"
+    },
+    {
+     "date": "2026-02-07",
+     "game": 2,
+     "rounds": 9,
+     "series": "demo-series-07"
+    },
+    {
+     "date": "2026-02-21",
+     "game": 1,
+     "rounds": 12,
+     "series": "demo-series-10"
+    }
+   ],
+   "defenceRounds": 55,
+   "enoughEvidence": true,
+   "hotspots": [
+    {
+     "ability": "trapwire",
+     "abilityName": "Trapwire",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.972,
+      "dx": -1.0,
+      "dy": 0.018
+     },
+     "casts": 22,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 15,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 19,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 20,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "foundry-0",
+     "kind": "trap",
+     "rounds": 21,
+     "x": 3303,
+     "y": 4400
+    },
+    {
+     "ability": "cyber-cage",
+     "abilityName": "Cyber Cage",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.974,
+      "dx": -0.932,
+      "dy": -0.362
+     },
+     "casts": 21,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 15,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 19,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 20,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "foundry-1",
+     "kind": "deployable",
+     "rounds": 20,
+     "x": 3795,
+     "y": 4818
+    },
+    {
+     "ability": "spycam",
+     "abilityName": "Spycam",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.968,
+      "dx": -0.855,
+      "dy": -0.519
+     },
+     "casts": 21,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 15,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 19,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 20,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "foundry-2",
+     "kind": "camera",
+     "rounds": 19,
+     "x": 4636,
+     "y": 5118
+    },
+    {
+     "ability": "trapwire",
+     "abilityName": "Trapwire",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.933,
+      "dx": -0.834,
+      "dy": -0.552
+     },
+     "casts": 13,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 14,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 16,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "foundry-3",
+     "kind": "trap",
+     "rounds": 13,
+     "x": 6577,
+     "y": 1399
+    },
+    {
+     "ability": "cyber-cage",
+     "abilityName": "Cyber Cage",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.965,
+      "dx": -0.534,
+      "dy": -0.845
+     },
+     "casts": 12,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 2,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 14,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 16,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "foundry-4",
+     "kind": "deployable",
+     "rounds": 12,
+     "x": 7036,
+     "y": 2043
+    },
+    {
+     "ability": "cyber-cage",
+     "abilityName": "Cyber Cage",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.968,
+      "dx": -0.986,
+      "dy": 0.167
+     },
+     "casts": 7,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 13,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 17,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 2,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "foundry-5",
+     "kind": "deployable",
+     "rounds": 6,
+     "x": 4244,
+     "y": 2611
+    }
+   ],
+   "maps": 5
+  },
+  "quarry": {
+   "defenceGames": [
+    {
+     "date": "2026-01-10",
+     "game": 1,
+     "rounds": 12,
+     "series": "demo-series-01"
+    },
+    {
+     "date": "2026-01-17",
+     "game": 1,
+     "rounds": 12,
+     "series": "demo-series-03"
+    },
+    {
+     "date": "2026-01-24",
+     "game": 1,
+     "rounds": 7,
+     "series": "demo-series-05"
+    },
+    {
+     "date": "2026-02-07",
+     "game": 1,
+     "rounds": 10,
+     "series": "demo-series-07"
+    },
+    {
+     "date": "2026-02-21",
+     "game": 2,
+     "rounds": 12,
+     "series": "demo-series-10"
+    }
+   ],
+   "defenceRounds": 53,
+   "enoughEvidence": true,
+   "hotspots": [
+    {
+     "ability": "spycam",
+     "abilityName": "Spycam",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.958,
+      "dx": -0.842,
+      "dy": -0.539
+     },
+     "casts": 25,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 1,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 5,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 6,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 7,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 8,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 9,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 11,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 13,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 14,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 15,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 16,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 17,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 18,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 22,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-0",
+     "kind": "camera",
+     "rounds": 24,
+     "x": 2190,
+     "y": 4574
+    },
+    {
+     "ability": "trapwire",
+     "abilityName": "Trapwire",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.953,
+      "dx": 0.057,
+      "dy": -0.998
+     },
+     "casts": 20,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 1,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 3,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 5,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 6,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 7,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 9,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 11,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 13,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 15,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 16,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 22,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-1",
+     "kind": "trap",
+     "rounds": 20,
+     "x": 1074,
+     "y": 3577
+    },
+    {
+     "ability": "cyber-cage",
+     "abilityName": "Cyber Cage",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.958,
+      "dx": 0.571,
+      "dy": -0.821
+     },
+     "casts": 20,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 2,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 4,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 10,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-2",
+     "kind": "deployable",
+     "rounds": 19,
+     "x": 6841,
+     "y": 4028
+    },
+    {
+     "ability": "cyber-cage",
+     "abilityName": "Cyber Cage",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.95,
+      "dx": -0.592,
+      "dy": -0.806
+     },
+     "casts": 19,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 12,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 1,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 3,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 5,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 6,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 7,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 11,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 15,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 16,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 17,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 18,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 3,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-3",
+     "kind": "deployable",
+     "rounds": 18,
+     "x": 1786,
+     "y": 3975
+    },
+    {
+     "ability": "trapwire",
+     "abilityName": "Trapwire",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.961,
+      "dx": 0.237,
+      "dy": -0.972
+     },
+     "casts": 18,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 2,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 4,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 10,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 15,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 21,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-4",
+     "kind": "trap",
+     "rounds": 17,
+     "x": 7397,
+     "y": 3425
+    },
+    {
+     "ability": "spycam",
+     "abilityName": "Spycam",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.963,
+      "dx": -0.528,
+      "dy": -0.849
+     },
+     "casts": 17,
+     "evidence": [
+      {
+       "date": "2026-01-10",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 10,
+       "series": "demo-series-01"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 2,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 4,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 10,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 13,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 14,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 16,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 17,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 19,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-07",
+       "game": 1,
+       "opponent": "Demo Falcons",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 20,
+       "series": "demo-series-07"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 1,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 2,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 4,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 5,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 6,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 7,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 9,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-5",
+     "kind": "camera",
+     "rounds": 17,
+     "x": 7781,
+     "y": 4601
+    },
+    {
+     "ability": "trapwire",
+     "abilityName": "Trapwire",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.951,
+      "dx": -0.983,
+      "dy": 0.184
+     },
+     "casts": 4,
+     "evidence": [
+      {
+       "date": "2026-01-17",
+       "game": 1,
+       "opponent": "Demo Lanterns",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 12,
+       "series": "demo-series-03"
+      },
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 19,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-6",
+     "kind": "trap",
+     "rounds": 3,
+     "x": 4186,
+     "y": 2629
+    },
+    {
+     "ability": "spycam",
+     "abilityName": "Spycam",
+     "agent": "Cypher",
+     "aim": {
+      "concentration": 0.958,
+      "dx": -0.262,
+      "dy": -0.965
+     },
+     "casts": 3,
+     "evidence": [
+      {
+       "date": "2026-01-24",
+       "game": 1,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Flex"
+       ],
+       "round": 19,
+       "series": "demo-series-05"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 8,
+       "series": "demo-series-10"
+      },
+      {
+       "date": "2026-02-21",
+       "game": 2,
+       "opponent": "Demo Comets",
+       "players": [
+        "Tide Sentinel"
+       ],
+       "round": 11,
+       "series": "demo-series-10"
+      }
+     ],
+     "id": "quarry-7",
+     "kind": "camera",
+     "rounds": 3,
+     "x": 4844,
+     "y": 4035
+    }
+   ],
+   "maps": 5
+  }
+ },
+ "name": "Demo Tide"
+}

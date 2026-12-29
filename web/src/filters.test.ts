@@ -12,8 +12,9 @@ const hotspot: Hotspot = {
   })),
 }
 const tm: TeamMap = {
-  defenceRoundDates: Array(4).fill('2026-01-01').concat(Array(4).fill('2026-01-02'), ['2026-01-03']),
-  defenceRounds: 9, maps: 2, enoughEvidence: true, hotspots: [hotspot],
+  defenceGames: [['2026-01-01', 4], ['2026-01-02', 4], ['2026-01-03', 1]].map(([date, rounds], i) => ({
+    date: String(date), rounds: Number(rounds), series: 'synthetic', game: i + 1 })),
+  defenceRounds: 9, maps: 3, enoughEvidence: true, hotspots: [hotspot],
 }
 const all = { player: '', from: '', to: '' }
 
@@ -33,8 +34,7 @@ describe('player and date filters (synthetic)', () => {
     expect(result.defenceRounds).toBe(8)
     expect(result.hotspots[0].evidence).toEqual([hotspot.evidence[0]])
     expect(fraction(result.hotspots[0], result)).toBe('1/8')
-    expect(result.maps).toBe(1)
-    expect(headline('A', 'haven', result)).toMatch(/^Not enough evidence/)
+    expect(result.maps).toBe(2) // both games count, even the one where Ada placed nothing
     expect(filterTeamMap(tm, { ...filters, player: '' }).defenceRounds).toBe(8)
   })
   it('handles open bounds, reversed ranges and empty matches', () => {
@@ -50,30 +50,22 @@ describe('player and date filters (synthetic)', () => {
     expect(result.defenceRounds).toBe(5)
     expect(result.enoughEvidence).toBe(false)
     expect(evidenceLevel(result.hotspots[0], result)).toBe('insufficient')
-    expect(headline('A', 'haven', result)).toMatch(/^Not enough evidence/)
+    expect(headline('A', 'haven', result, result.hotspots[0], 'B2')).toMatch(/^Not enough evidence/)
   })
 })
 
-describe('date-filtered map counts (synthetic)', () => {
-  it('preserves original maps without dates, including player-only filters', () => {
-    expect(filterTeamMap(tm, all).maps).toBe(2)
-    expect(filterTeamMap(tm, { ...all, player: 'Unknown' }).maps).toBe(2)
+describe('games and order after filtering (synthetic)', () => {
+  it('a date range that excludes nothing changes nothing', () => {
+    const result = filterTeamMap(tm, { ...all, from: '2026-01-01', to: '2026-01-03' })
+    expect([result.defenceRounds, result.maps, result.enoughEvidence]).toEqual([9, 3, true])
   })
-  it('counts distinct series/game pairs across all kept hotspots', () => {
-    const rows = [
-      { ...hotspot.evidence[0], series: 'A', game: 1 },
-      { ...hotspot.evidence[0], series: 'A', game: 2 },
-      { ...hotspot.evidence[0], series: 'B', game: 1 },
-    ]
-    const input = { ...tm, maps: 10, hotspots: [
-      { ...hotspot, evidence: rows.slice(0, 2) },
-      { ...hotspot, id: 'b', evidence: [rows[0], rows[2]] },
-    ] }
-    for (const bounds of [{ from: '2026-01-01', to: '' }, { from: '', to: '2026-01-01' }]) {
-      expect(filterTeamMap(input, { player: '', ...bounds }).maps).toBe(3)
-      expect(filterTeamMap(input, { player: 'Unknown', ...bounds }).maps).toBe(0)
-    }
-    expect(input.maps).toBe(10)
-    expect(filterTeamMap(input, { ...all, from: '2027-01-01' }).maps).toBe(0)
+  it('a player filter never changes rounds or games', () => {
+    const result = filterTeamMap(tm, { ...all, player: 'Unknown' })
+    expect([result.defenceRounds, result.maps, result.hotspots]).toEqual([9, 3, []])
+  })
+  it('sorts hotspots again by their filtered counts', () => {
+    const other = { ...hotspot, id: 'b', rounds: 2, evidence: hotspot.evidence.slice(1).map((e) => ({ ...e, date: '2026-01-03' })) }
+    const result = filterTeamMap({ ...tm, hotspots: [hotspot, other] }, { ...all, from: '2026-01-03' })
+    expect(result.hotspots.map((h) => [h.id, h.rounds])).toEqual([['b', 2], ['a', 1]])
   })
 })

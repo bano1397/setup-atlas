@@ -21,8 +21,16 @@ export interface Hotspot {
   evidence: Evidence[]
 }
 
+/** One game in which the team defended at least one round, oldest first. */
+export interface DefenceGame {
+  series: string
+  game: number
+  date: string
+  rounds: number
+}
+
 export interface TeamMap {
-  defenceRoundDates: string[]
+  defenceGames: DefenceGame[]
   defenceRounds: number
   maps: number
   enoughEvidence: boolean
@@ -43,6 +51,8 @@ export interface TeamIndexEntry {
 
 export interface AtlasIndex {
   demo?: boolean
+  /** Name of the team shown as "Self-scout". */
+  selfScout?: string
   minGames?: number
   minDefenceRounds: number
   radiusCm: number
