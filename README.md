@@ -4,6 +4,8 @@
 
 Built by Shehar Bano for the Cloud9 x JetBrains "Sky's The Limit" Hackathon 2026, Category 1 (VALORANT tactical scouting, utility placement and ability analysis).
 
+**[Try the live demo](https://bano1397.github.io/setup-atlas/)** (invented demo data, no sign-in, runs in the browser)
+
 ![Setup Atlas running on the synthetic demo dataset](docs/images/demo-map.png)
 
 ![The app notices that the team changed its habit](docs/images/demo-shift.png)
@@ -42,7 +44,7 @@ npm install
 npm run dev
 ```
 
-The app finds no local GRID build, falls back to `web/public/demo`, and shows a orange "Demo data" banner.
+The app finds no local GRID build, falls back to `web/public/demo`, and shows an orange "Demo data" banner.
 
 ### With your own copy of the GRID data
 

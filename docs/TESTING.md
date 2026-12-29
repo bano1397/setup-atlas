@@ -38,6 +38,7 @@ Results last run on 28 Dec 2026: all passing.
 ## Checked on the real GRID data (local only)
 
 - Full build of 817 series (28 Dec 2026): every n equals its evidence rows and never exceeds N.
+- Live demo site (29 Dec 2026): the 25 Playwright tests pass in Chrome against the published address, and no `data/` folder is served.
 - 274 team-map pages opened in the browser: no errors, headline and top hotspot agree, no hotspot outside the map.
 
 ## Not tested
